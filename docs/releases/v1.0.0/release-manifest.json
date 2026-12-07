@@ -1,0 +1,234 @@
+{
+  "schema": 1,
+  "public_repository": "Jiang831/JZH-MT-Core-Release",
+  "release_tag": "v1.0.0",
+  "status": "RELEASE_GO",
+  "draft": false,
+  "assets": [
+    {
+      "file": "JZH-MT-Core-v1.19.34-JZH-MT.1-windows-amd64.exe",
+      "kind": "standalone-core",
+      "platform": "windows",
+      "architecture": "amd64",
+      "product_version": "v1.19.34-JZH-MT.1",
+      "core_version": "v1.19.34-JZH-MT.1",
+      "client_version": null,
+      "build_id": "b5f213789eb19c54b244f97fa697cf7bf27155ec2154f0eb95c13927df076b76",
+      "sha256": "de3c4eb1a6e02226a326a782265d10900ec8d10d9ffe51f160fce45b70cf3570",
+      "release": "RELEASE_GO",
+      "source_commit": "d991bf2675519bf24511749e355002c27350b6e4",
+      "acceptance": {
+        "running_core": {
+          "status": "PASS",
+          "evidence_id": "f18e3b382e3aa0cfe0d46de4855ac5e668052be9f7f7d113d59cda594a0bca32",
+          "tested_installer_sha256": "23d648e91a03923487cebc0dc09209725508eb759cc8d0b76d757852d2f1e618",
+          "basis": "UNCHANGED_R11_RUNTIME_COMPONENTS",
+          "artifact_sha256": "de3c4eb1a6e02226a326a782265d10900ec8d10d9ffe51f160fce45b70cf3570"
+        },
+        "tailnet_e2e": {
+          "status": "TAILNET_E2E_PASS",
+          "evidence_id": "f18e3b382e3aa0cfe0d46de4855ac5e668052be9f7f7d113d59cda594a0bca32",
+          "tested_installer_sha256": "23d648e91a03923487cebc0dc09209725508eb759cc8d0b76d757852d2f1e618",
+          "basis": "UNCHANGED_R11_RUNTIME_COMPONENTS",
+          "artifact_sha256": "de3c4eb1a6e02226a326a782265d10900ec8d10d9ffe51f160fce45b70cf3570"
+        }
+      },
+      "download_url": "https://github.com/Jiang831/JZH-MT-Core-Release/releases/download/v1.0.0/JZH-MT-Core-v1.19.34-JZH-MT.1-windows-amd64.exe",
+      "records": "https://github.com/Jiang831/JZH-MT-Core-Release/tree/v1.0.0/docs/releases/v1.0.0/windows"
+    },
+    {
+      "file": "ClashMeta-T-2.11.38-arm64-v8a.apk",
+      "platform": "android",
+      "architecture": "arm64-v8a",
+      "product_version": "2.11.38",
+      "build_id": "6a49f15ccc60ac4738b35a2e39daae442257f0b73284f6fc2da0635972a2c3c1",
+      "sha256": "1e46402d9349c60122892c4feaa833f8560f6815523c8c8f8c109f783d045196",
+      "certificate_sha256": "267dab742235861da602979ddcea2b87be109839f7b31339f3d9d64ddc73a370",
+      "core_version": "v1.19.34-JZH-MT.1-Android",
+      "source_commit": "e8b0697c843b23222476bb3fac12160e1ee759c9",
+      "kind": "android-apk",
+      "release": "RELEASE_GO",
+      "download_url": "https://github.com/Jiang831/JZH-MT-Core-Release/releases/download/v1.0.0/ClashMeta-T-2.11.38-arm64-v8a.apk",
+      "records": "https://github.com/Jiang831/JZH-MT-Core-Release/tree/v1.0.0/docs/releases/v1.0.0/android"
+    },
+    {
+      "file": "Clash-Verge-Rev-JZH-MT-2.5.10-r12-x64-setup.exe",
+      "kind": "desktop-installer",
+      "platform": "windows",
+      "architecture": "amd64",
+      "product_version": "2.5.10.12",
+      "core_version": "v1.19.34-JZH-MT.1",
+      "client_version": "2.5.10",
+      "build_id": "b5f213789eb19c54b244f97fa697cf7bf27155ec2154f0eb95c13927df076b76",
+      "sha256": "f8d8fd44b187c43102bd306930c0ccd0c00f5d8e6f71922a1812ba3ad38638d9",
+      "release": "RELEASE_GO",
+      "source_commit": "d991bf2675519bf24511749e355002c27350b6e4",
+      "acceptance": {
+        "clean_install": {
+          "status": "PASS",
+          "evidence_id": "f4c408cba352151021f37ac34430df0f7568f82a1d84ae532731de353afed6c2",
+          "tested_installer_sha256": "f8d8fd44b187c43102bd306930c0ccd0c00f5d8e6f71922a1812ba3ad38638d9",
+          "basis": "R12_VM_LIFECYCLE",
+          "artifact_sha256": "f8d8fd44b187c43102bd306930c0ccd0c00f5d8e6f71922a1812ba3ad38638d9"
+        },
+        "existing_install_upgrade": {
+          "status": "PASS",
+          "evidence_id": "f4c408cba352151021f37ac34430df0f7568f82a1d84ae532731de353afed6c2",
+          "tested_installer_sha256": "f8d8fd44b187c43102bd306930c0ccd0c00f5d8e6f71922a1812ba3ad38638d9",
+          "basis": "R12_VM_LIFECYCLE",
+          "artifact_sha256": "f8d8fd44b187c43102bd306930c0ccd0c00f5d8e6f71922a1812ba3ad38638d9"
+        },
+        "configuration_preserved": {
+          "status": "PASS",
+          "evidence_id": "f4c408cba352151021f37ac34430df0f7568f82a1d84ae532731de353afed6c2",
+          "tested_installer_sha256": "f8d8fd44b187c43102bd306930c0ccd0c00f5d8e6f71922a1812ba3ad38638d9",
+          "basis": "R12_VM_LIFECYCLE",
+          "artifact_sha256": "f8d8fd44b187c43102bd306930c0ccd0c00f5d8e6f71922a1812ba3ad38638d9"
+        },
+        "service_lifecycle": {
+          "status": "PASS",
+          "evidence_id": "f4c408cba352151021f37ac34430df0f7568f82a1d84ae532731de353afed6c2",
+          "tested_installer_sha256": "f8d8fd44b187c43102bd306930c0ccd0c00f5d8e6f71922a1812ba3ad38638d9",
+          "basis": "R12_VM_LIFECYCLE",
+          "artifact_sha256": "f8d8fd44b187c43102bd306930c0ccd0c00f5d8e6f71922a1812ba3ad38638d9"
+        },
+        "upstream_rollback": {
+          "status": "PASS",
+          "evidence_id": "f4c408cba352151021f37ac34430df0f7568f82a1d84ae532731de353afed6c2",
+          "tested_installer_sha256": "f8d8fd44b187c43102bd306930c0ccd0c00f5d8e6f71922a1812ba3ad38638d9",
+          "basis": "R12_VM_LIFECYCLE",
+          "artifact_sha256": "f8d8fd44b187c43102bd306930c0ccd0c00f5d8e6f71922a1812ba3ad38638d9"
+        },
+        "update_protection": {
+          "status": "PASS",
+          "evidence_id": "f4c408cba352151021f37ac34430df0f7568f82a1d84ae532731de353afed6c2",
+          "tested_installer_sha256": "f8d8fd44b187c43102bd306930c0ccd0c00f5d8e6f71922a1812ba3ad38638d9",
+          "basis": "R12_VM_LIFECYCLE",
+          "artifact_sha256": "f8d8fd44b187c43102bd306930c0ccd0c00f5d8e6f71922a1812ba3ad38638d9"
+        },
+        "uninstall_reinstall": {
+          "status": "PASS",
+          "evidence_id": "f4c408cba352151021f37ac34430df0f7568f82a1d84ae532731de353afed6c2",
+          "tested_installer_sha256": "f8d8fd44b187c43102bd306930c0ccd0c00f5d8e6f71922a1812ba3ad38638d9",
+          "basis": "R12_VM_LIFECYCLE",
+          "artifact_sha256": "f8d8fd44b187c43102bd306930c0ccd0c00f5d8e6f71922a1812ba3ad38638d9"
+        },
+        "running_core": {
+          "status": "PASS",
+          "evidence_id": "f18e3b382e3aa0cfe0d46de4855ac5e668052be9f7f7d113d59cda594a0bca32",
+          "tested_installer_sha256": "23d648e91a03923487cebc0dc09209725508eb759cc8d0b76d757852d2f1e618",
+          "basis": "UNCHANGED_R11_RUNTIME_COMPONENTS",
+          "artifact_sha256": "f8d8fd44b187c43102bd306930c0ccd0c00f5d8e6f71922a1812ba3ad38638d9"
+        },
+        "authenticated_state_preserved": {
+          "status": "PASS",
+          "evidence_id": "f18e3b382e3aa0cfe0d46de4855ac5e668052be9f7f7d113d59cda594a0bca32",
+          "tested_installer_sha256": "23d648e91a03923487cebc0dc09209725508eb759cc8d0b76d757852d2f1e618",
+          "basis": "UNCHANGED_R11_RUNTIME_COMPONENTS",
+          "artifact_sha256": "f8d8fd44b187c43102bd306930c0ccd0c00f5d8e6f71922a1812ba3ad38638d9"
+        },
+        "proxy_traffic": {
+          "status": "PASS",
+          "evidence_id": "f18e3b382e3aa0cfe0d46de4855ac5e668052be9f7f7d113d59cda594a0bca32",
+          "tested_installer_sha256": "23d648e91a03923487cebc0dc09209725508eb759cc8d0b76d757852d2f1e618",
+          "basis": "UNCHANGED_R11_RUNTIME_COMPONENTS",
+          "artifact_sha256": "f8d8fd44b187c43102bd306930c0ccd0c00f5d8e6f71922a1812ba3ad38638d9"
+        },
+        "service_tun": {
+          "status": "PASS",
+          "evidence_id": "f18e3b382e3aa0cfe0d46de4855ac5e668052be9f7f7d113d59cda594a0bca32",
+          "tested_installer_sha256": "23d648e91a03923487cebc0dc09209725508eb759cc8d0b76d757852d2f1e618",
+          "basis": "UNCHANGED_R11_RUNTIME_COMPONENTS",
+          "artifact_sha256": "f8d8fd44b187c43102bd306930c0ccd0c00f5d8e6f71922a1812ba3ad38638d9"
+        },
+        "boot_recovery": {
+          "status": "PASS",
+          "evidence_id": "f18e3b382e3aa0cfe0d46de4855ac5e668052be9f7f7d113d59cda594a0bca32",
+          "tested_installer_sha256": "23d648e91a03923487cebc0dc09209725508eb759cc8d0b76d757852d2f1e618",
+          "basis": "UNCHANGED_R11_RUNTIME_COMPONENTS",
+          "artifact_sha256": "f8d8fd44b187c43102bd306930c0ccd0c00f5d8e6f71922a1812ba3ad38638d9"
+        },
+        "tailnet_tcp_udp_bidirectional": {
+          "status": "PASS",
+          "evidence_id": "f18e3b382e3aa0cfe0d46de4855ac5e668052be9f7f7d113d59cda594a0bca32",
+          "tested_installer_sha256": "23d648e91a03923487cebc0dc09209725508eb759cc8d0b76d757852d2f1e618",
+          "basis": "UNCHANGED_R11_RUNTIME_COMPONENTS",
+          "artifact_sha256": "f8d8fd44b187c43102bd306930c0ccd0c00f5d8e6f71922a1812ba3ad38638d9"
+        },
+        "tailnet_acl_allow_deny": {
+          "status": "PASS",
+          "evidence_id": "f18e3b382e3aa0cfe0d46de4855ac5e668052be9f7f7d113d59cda594a0bca32",
+          "tested_installer_sha256": "23d648e91a03923487cebc0dc09209725508eb759cc8d0b76d757852d2f1e618",
+          "basis": "UNCHANGED_R11_RUNTIME_COMPONENTS",
+          "artifact_sha256": "f8d8fd44b187c43102bd306930c0ccd0c00f5d8e6f71922a1812ba3ad38638d9"
+        },
+        "tailnet_configuration_reload": {
+          "status": "PASS",
+          "evidence_id": "f18e3b382e3aa0cfe0d46de4855ac5e668052be9f7f7d113d59cda594a0bca32",
+          "tested_installer_sha256": "23d648e91a03923487cebc0dc09209725508eb759cc8d0b76d757852d2f1e618",
+          "basis": "UNCHANGED_R11_RUNTIME_COMPONENTS",
+          "artifact_sha256": "f8d8fd44b187c43102bd306930c0ccd0c00f5d8e6f71922a1812ba3ad38638d9"
+        },
+        "tailnet_network_recovery": {
+          "status": "PASS",
+          "evidence_id": "f18e3b382e3aa0cfe0d46de4855ac5e668052be9f7f7d113d59cda594a0bca32",
+          "tested_installer_sha256": "23d648e91a03923487cebc0dc09209725508eb759cc8d0b76d757852d2f1e618",
+          "basis": "UNCHANGED_R11_RUNTIME_COMPONENTS",
+          "artifact_sha256": "f8d8fd44b187c43102bd306930c0ccd0c00f5d8e6f71922a1812ba3ad38638d9"
+        },
+        "tailnet_e2e": {
+          "status": "TAILNET_E2E_PASS",
+          "evidence_id": "f18e3b382e3aa0cfe0d46de4855ac5e668052be9f7f7d113d59cda594a0bca32",
+          "tested_installer_sha256": "23d648e91a03923487cebc0dc09209725508eb759cc8d0b76d757852d2f1e618",
+          "basis": "UNCHANGED_R11_RUNTIME_COMPONENTS",
+          "artifact_sha256": "f8d8fd44b187c43102bd306930c0ccd0c00f5d8e6f71922a1812ba3ad38638d9"
+        },
+        "profile_import": {
+          "status": "PASS",
+          "evidence_id": "5e6d9e28ea641d35cdc03f51fb3b41ac9388ad9b943d3a8684295cf042558159",
+          "tested_installer_sha256": "bd629c1d37303bc387f9ef48aef96bd691a1b99fbc3812bb98bc0b163a42382e",
+          "basis": "EXISTING_OPERATOR_IMPORT_AND_R12_RULE_PARSE",
+          "scope": "Clash Verge Rev 2.5.10 profile import accepted earlier. The R11 desktop patches do not change the import implementation. The R12 rules passed config parsing on the exact release core.",
+          "artifact_sha256": "f8d8fd44b187c43102bd306930c0ccd0c00f5d8e6f71922a1812ba3ad38638d9"
+        }
+      },
+      "download_url": "https://github.com/Jiang831/JZH-MT-Core-Release/releases/download/v1.0.0/Clash-Verge-Rev-JZH-MT-2.5.10-r12-x64-setup.exe",
+      "records": "https://github.com/Jiang831/JZH-MT-Core-Release/tree/v1.0.0/docs/releases/v1.0.0/windows"
+    }
+  ],
+  "supporting_files": {
+    "android/audit/acceptance-and-distribution.json": "1966509f3a04d5dcf71eafed7a62fe769f073d8342fca85b18a1d9d7657eb01f",
+    "android/notices/android-license-inventory.json": "602b84af9e6219ef979d0c5b20faab5cff1e4026f844d4f81d5062aa49f74dbd",
+    "android/notices/android-third-party-notices.zip": "58a13b64e30f5819686303d9800e13b1f71961bfdcf709e317f7b41f0a80b319",
+    "android/notices/LICENSE": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+    "android/notices/PRIVACY_POLICY.md": "336af7884f467071534a771d0dfdee42d69f4694b7409dd7059c6f16542b331f",
+    "android/sbom/android-arm64-sbom.cdx.json": "fec3bb7649ffe1db6f2bff89a748db98f84756cf2c5b548dc24170ff8f21b780",
+    "android/source/android-rule-data.zip": "768e560250a102cc3e8bb94f6e74d2ba4b2023a29fe989dfcc46cb3cf0cfbb6d",
+    "android/source/BUILD-ANDROID.md": "680340c0de4365f048829e3c837013dd4ceec91a8dd1a21f27b427f61fe2f591",
+    "android/source/candidate-source-inputs.zip": "4466d7bf6358d14750bd28901778dedc0f710b9c25e6570e7f80d6e712707192",
+    "android/source/mihomo-pinned-source.zip": "6a0a15d141ef6d406a39d7fb82935c90f39477fec3e0736649918ef6f293cf31",
+    "android/source/windows-core-lock/candidate.mod": "199473b110c46e99993e63df7d2308e586e538fa867c8208984ea7620679935f",
+    "android/source/windows-core-lock/candidate.sum": "fd58accaf24ca9d0742b0cc50961908bfc058486f458417f353379d0abd03498",
+    "android/source/windows-core-lock/manifest.json": "437f1cb99f781a19ab39ba7461242221f6e710894de0e873348ebaa3a8837fa7",
+    "README.md": "0dad641937be88d8af52cb424c9a8ac354e71763f1d2ca516279b1a753ca4f2b",
+    "RELEASE-NOTES.md": "44e59822c2ebcc51d48500fe0a84b0a84ab57630fa6377cf0835964e2591b21b",
+    "SHA256SUMS.txt": "22ff0935b06a609a1561c38018840a6f8090d8ce49c674108b29a51257ef94ec",
+    "windows/audit/chacha-licensed-equivalent-source.json": "9546d6b0680458a1d42aa2157aa83f5938237cb86ac0adbb2fc28888d09c43a9",
+    "windows/audit/distribution-provenance.json": "c0cd1789a1b080cdf7754494fa4c00a263395f63997505fcdbc6da8e0cce3dbd",
+    "windows/audit/release-audit.json": "b549b13fff26eec47c72f9f4e783439e0716b0b864628aad706823d737c4b7fa",
+    "windows/notices/desktop-security-crates-notices.zip": "9d675d6b638bbe18eee9e74e6ffa410661b9c6e032ad191d4705d06b640c331e",
+    "windows/notices/LICENSE": "230184f60bae2feaf244f10a8bac053c8ff33a183bcc365b4d8b876d2b7f4809",
+    "windows/notices/source-notices.zip": "f7103f35f3bdc2851ba82d3f1fefab799e3d68ca17f28f09b458e01fb974e76b",
+    "windows/notices/THIRD-PARTY-NOTICES.md": "55ee8c8f19fcfec84cf87f6aba49867943e9d9a9d22ca6fe183bde5dbda507e9",
+    "windows/notices/windows-core-notices-review.zip": "cb68ff63d7f8809f668c368c0866a9f088835c2db42f35b247d297cd57ff84d7",
+    "windows/sbom/windows-amd64-sbom.cdx.json": "7468f1704a355f47149d9f7f9e98507fa27d58c130ca36474d672d48918eb9d5",
+    "windows/sbom/windows-core-sbom.cdx.json": "65137aa70e63ba25dbbd09252714dcda9b4ce6ef40c4150c7bc1d681eb58fed5",
+    "windows/source/BUILD-WINDOWS.md": "fb9a0fd3c57461fc03a130f2f5aa946fea5939a06066bda5faad5917ca797bc1",
+    "windows/source/candidate-source-inputs.zip": "69d31683345605451b20bfad2a5a4d6a5ea7aca5773efca3e85f8d47b6771fa2",
+    "windows/source/chacha-mit-corresponding-source.zip": "ce52577ffc632a7170d847e3b58148f8c0ea741ea692c3f78ad4eabfb18a691e",
+    "windows/source/Clash-Verge-Rev-JZH-MT-2.5.10-r12-x64-source-inputs.zip": "15cb77a5a9699225ce81904ef0c3a50cd7c13523da77db522bd280aefd510330",
+    "windows/source/mihomo-pinned-source.zip": "6a0a15d141ef6d406a39d7fb82935c90f39477fec3e0736649918ef6f293cf31",
+    "windows/source/NSIS_Simple_Service_Plugin_Unicode_1.30.zip": "58a58f257fc5906e3a0215f67ae7a72f468a8d7d7d3019065423eb704fbfaf66",
+    "windows/source/nsis_tauri_utils-v0.5.3-source.tar.gz": "34150c4cee737baca022a18d4b0483c5e8f684924249f0580fbef3d6dfe970d4"
+  }
+}

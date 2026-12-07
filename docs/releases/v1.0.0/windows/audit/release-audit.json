@@ -1,0 +1,50 @@
+{
+  "status": "DISTRIBUTION_REVIEW_PASS",
+  "installer_sha256": "f8d8fd44b187c43102bd306930c0ccd0c00f5d8e6f71922a1812ba3ad38638d9",
+  "source_inputs_sha256": "15cb77a5a9699225ce81904ef0c3a50cd7c13523da77db522bd280aefd510330",
+  "product_version": "2.5.10.12",
+  "inherited_runtime": {
+    "status": "TAILNET_E2E_PASS",
+    "tested_installer_sha256": "23d648e91a03923487cebc0dc09209725508eb759cc8d0b76d757852d2f1e618",
+    "receipt_sha256": "f18e3b382e3aa0cfe0d46de4855ac5e668052be9f7f7d113d59cda594a0bca32",
+    "scope": "Unchanged custom Go core, Windows desktop, launcher and service. The repackaged setup has a separate lifecycle gate."
+  },
+  "checks": {
+    "license_review": "PASS",
+    "product_sbom_review": "PASS",
+    "product_vulnerability_review": "PASS",
+    "sensitive_content_review": "PASS"
+  },
+  "go_binary_scan": {
+    "rollback": {
+      "db_last_modified": "2026-12-04T21:12:45Z",
+      "findings": 0
+    },
+    "custom": {
+      "go_version": null,
+      "db_last_modified": "2026-12-04T21:12:45Z",
+      "findings": []
+    }
+  },
+  "gui_and_service_security_scope": "Exact R11 reviewed GUI and service bytes with previously reviewed non-applicable or maintenance advisories.",
+  "sbom": {
+    "files": 45,
+    "service_target_libraries": 132,
+    "service_scope": "Official executable hashes and Windows target Cargo resolution; no link map for the published binary."
+  },
+  "secret_scan": {
+    "reported": 97,
+    "reviewed_upstream_fixtures": 97,
+    "unresolved": 0
+  },
+  "release": "RELEASE_BLOCKED",
+  "lifecycle": "PENDING_VM_RECEIPT",
+  "records": {
+    "LICENSE": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+    "THIRD-PARTY-NOTICES.md": "55ee8c8f19fcfec84cf87f6aba49867943e9d9a9d22ca6fe183bde5dbda507e9",
+    "RELEASE-NOTES.md": "95929440e9b370c7d324d1c73c3a8599b00bfceb5a20c842108393fe3d94a491",
+    "distribution-provenance.json": "c0cd1789a1b080cdf7754494fa4c00a263395f63997505fcdbc6da8e0cce3dbd",
+    "windows-amd64-sbom.cdx.json": "7468f1704a355f47149d9f7f9e98507fa27d58c130ca36474d672d48918eb9d5",
+    "payload-inventory.json": "31acd5d8547ac68af21e04ce262f0e27a2323b766d8763240744298c3a6ad39b"
+  }
+}

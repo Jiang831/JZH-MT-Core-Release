@@ -1,0 +1,16 @@
+name: Installation or runtime issue
+description: Report a reproducible failure using redacted information
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Platform, architecture, release version and Build ID
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps, expected result and actual result
+      description: Remove subscriptions, keys, credentials and personal network details.
+    validations:
+      required: true

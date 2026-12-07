@@ -1,0 +1,40 @@
+{
+  "targeted": {
+    "device": "Xiaomi MIX 4",
+    "upgrade": "PASS",
+    "profiles_preserved": "PASS",
+    "scanner_cancel": "PASS",
+    "qr_decoded": "PASS",
+    "fixture_downloaded": "PASS",
+    "qr_import": "PASS",
+    "receipt_sha256": "64dca059171cf1c5afb4acafbf268946e97f5b9985f05f5f0a18f77c4a107185"
+  },
+  "inherited_runtime": {
+    "basis": "NATIVE_RUNTIME_RULES_AND_APPLICATION_MANIFEST_EQUIVALENT",
+    "previous_tested_apk_sha256": "72d287bd9b47b88e0b388b1479a388d8b7b3e77d35edd8dd5bae48017b3f6347",
+    "runtime": "ANDROID_RUNTIME_ACCEPTANCE_PASS",
+    "lock_screen": "SCREEN_OFF_INBOUND_TCP_UDP_5MIN_PASS",
+    "native_files": {
+      "lib/arm64-v8a/libbridge.so": "d92928993fd131f2530d66cc33cdda90d6a266d65dbe355afa9ef61cc741bde9",
+      "lib/arm64-v8a/libclash.so": "e9aa6bd8dfa7e0ac6269bfaea9a5cca6f5735b18d335f3ac6e98a04afbb7d6d0",
+      "lib/arm64-v8a/libimage_processing_util_jni.so": "3e0071afcdc7e321f839e196d266014182f18d0988e4455acc9857a085b2184e",
+      "lib/arm64-v8a/libsurface_util_jni.so": "ee3f0d56f81cc0a301db32dc4fd51274c3216733b4c40172768e38bc5049a265"
+    }
+  },
+  "dependency_scan": {
+    "apk_sha256": "dbdbdabe587caf1521ff0ae65c8a3c322ba3ebdc5d21c5c61c73bf3a327a063e",
+    "build_id": "6a49f15ccc60ac4738b35a2e39daae442257f0b73284f6fc2da0635972a2c3c1",
+    "apk_entries": 736,
+    "resolved_maven": 93,
+    "osv_scanned_maven": 93,
+    "osv_exit": 0,
+    "maven_findings": [],
+    "go_binary_exit": 0,
+    "go_vuln_db_last_modified": "2026-12-04T21:12:45Z",
+    "go_binary_findings": 0,
+    "status": "DEPENDENCY_SCAN_PASS"
+  },
+  "known_upstream_source_fixtures": 48,
+  "source_secret_findings_unresolved": 0,
+  "apk_printable_content_secret_findings": 0
+}
