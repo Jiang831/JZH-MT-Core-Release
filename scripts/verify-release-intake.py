@@ -149,9 +149,10 @@ def verify_grouped_release(assets_dir, records, tag, repository):
             audit_file = "android/audit/acceptance-and-distribution.json"
             require(audit_file in manifest["supporting_files"], "Missing locked Android acceptance report")
             audit = json.loads((records / audit_file).read_bytes())
+            runtime = audit.get("runtime") or audit.get("inherited_runtime", {}).get("runtime")
             require(all(audit["targeted"].get(field) == "PASS" for field in
                         ("upgrade", "profiles_preserved", "scanner_cancel", "qr_import"))
-                    and audit["inherited_runtime"].get("runtime") == "ANDROID_RUNTIME_ACCEPTANCE_PASS"
+                    and runtime == "ANDROID_RUNTIME_ACCEPTANCE_PASS"
                     and audit["dependency_scan"].get("build_id") == asset["build_id"],
                     "Android runtime, scan or upgrade evidence is incomplete")
         else:
