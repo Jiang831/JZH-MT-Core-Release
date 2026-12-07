@@ -14,4 +14,6 @@ JZH-MT-Core 为 Windows 和 Android 提供完整客户端。两端共用 Mihomo/
 
 [正式发行](https://github.com/Jiang831/JZH-MT-Core-Release/releases/tag/v1.0.0) · [校验值](docs/releases/v1.0.0/SHA256SUMS.txt) · [对应源码和许可证](docs/releases/v1.0.0/README.md)
 
+[上游检查与发版维护](docs/MAINTENANCE.md)
+
 Windows 客户端基于 Clash Verge Rev。Android 客户端基于 ClashMetaForAndroid，并整合 ClashMeta-T 的 Android 适配。本项目为独立第三方发行。

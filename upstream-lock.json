@@ -1,0 +1,39 @@
+{
+  "android": {
+    "repo": "MetaCubeX/ClashMetaForAndroid",
+    "tag": "v2.11.37",
+    "commit": "f454fa8c569ea2a2396f2fe453ac8263832001d8",
+    "application_base": "215e017ae88ac2a1edf24fdb520512c1423c89f4",
+    "scope": "android"
+  },
+  "clash_verge_rev": {
+    "repo": "clash-verge-rev/clash-verge-rev",
+    "tag": "v2.5.10",
+    "commit": "c83f7ad529c7c9cb3d2d54a0955ef8c1b22a411b",
+    "scope": "windows"
+  },
+  "clash_verge_service": {
+    "repo": "clash-verge-rev/clash-verge-service-ipc",
+    "tag": "v2.7.7",
+    "commit": "3ed29700b093190b5e7addcaa892e77f172af544",
+    "scope": "windows"
+  },
+  "mihomo": {
+    "repo": "MetaCubeX/mihomo",
+    "tag": "v1.19.34",
+    "commit": "0455d0d28c4526937380505153e65a843d8612e8",
+    "scope": "shared_core"
+  },
+  "tailscale_fork": {
+    "repo": "MetaCubeX/tailscale",
+    "branch": "main",
+    "commit": "ff0ecd81818198276db45f60d6912b4ef518fac4",
+    "scope": "shared_core"
+  },
+  "tailscale_official": {
+    "repo": "tailscale/tailscale",
+    "tag": "v1.106.4",
+    "commit": "495fc46e0376ace00c2c941cafd9d43a7be01e73",
+    "scope": "security_reference"
+  }
+}

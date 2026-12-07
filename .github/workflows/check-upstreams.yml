@@ -1,0 +1,19 @@
+name: Check reviewed upstream versions
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  inspect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Compare client, core, and Tailscale sources
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/check-upstreams.py

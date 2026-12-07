@@ -5,6 +5,7 @@ import argparse
 import json
 from pathlib import Path
 import re
+import subprocess
 import sys
 
 PRODUCT_CHECKS = {
@@ -120,14 +121,99 @@ def verify(root, tag, repository, records=None):
     return [root / asset["file"] for asset in assets]
 
 
+def verify_grouped_release(assets_dir, records, tag, repository):
+    """Check a release whose supporting records live in its tagged source tree."""
+    manifest = json.loads((records / "release-manifest.json").read_bytes())
+    require((manifest.get("public_repository"), manifest.get("release_tag"), manifest.get("status"),
+             manifest.get("draft")) == (repository, tag, "RELEASE_GO", False),
+            "The tagged release manifest is not approved for this repository")
+    assets = manifest["assets"]
+    supported = {(a["platform"], a["architecture"]) for a in assets if a["kind"] in PRODUCT_CHECKS}
+    paths = []
+    for asset in assets:
+        filename = asset["file"]
+        require(re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9._+~-]{0,180}", filename), "Unsafe asset name")
+        url = f"https://github.com/{repository}/releases/download/{tag}/{filename}"
+        require(asset["download_url"] == url and asset["release"] == "RELEASE_GO", "Product is not approved")
+        path = assets_dir / filename
+        require(path.is_file() and not path.is_symlink(), f"Missing regular file {filename}")
+        with path.open("rb") as source:
+            require(hashlib.file_digest(source, "sha256").hexdigest() == asset["sha256"],
+                    f"SHA-256 mismatch for {filename}")
+        if asset["kind"] == "android-apk":
+            require(asset["platform"] == "android" and asset["architecture"] == "arm64-v8a"
+                    and re.fullmatch(r"[a-f0-9]{64}", asset.get("certificate_sha256", ""))
+                    and re.fullmatch(r"[a-f0-9]{40}", asset.get("source_commit", ""))
+                    and re.fullmatch(r"[a-f0-9]{64}", asset.get("build_id", "")),
+                    "The Android source, signing or architecture lock is incomplete")
+            audit_file = "android/audit/acceptance-and-distribution.json"
+            require(audit_file in manifest["supporting_files"], "Missing locked Android acceptance report")
+            audit = json.loads((records / audit_file).read_bytes())
+            require(all(audit["targeted"].get(field) == "PASS" for field in
+                        ("upgrade", "profiles_preserved", "scanner_cancel", "qr_import"))
+                    and audit["inherited_runtime"].get("runtime") == "ANDROID_RUNTIME_ACCEPTANCE_PASS"
+                    and audit["dependency_scan"].get("build_id") == asset["build_id"],
+                    "Android runtime, scan or upgrade evidence is incomplete")
+        else:
+            check_asset(asset, supported)
+        paths.append(path)
+    require(supported and len({p.name for p in paths}) == len(paths)
+            and {p.name for p in assets_dir.iterdir()} == {p.name for p in paths},
+            "The upload directory must contain only the unique approved product files")
+    support = manifest["supporting_files"]
+    require({"SHA256SUMS.txt", "RELEASE-NOTES.md", "README.md"}.issubset(support),
+            "Release records, notes or checksum ledger missing")
+    for relative, expected in support.items():
+        candidate = records / relative
+        require(candidate.is_file() and not candidate.is_symlink()
+                and candidate.resolve().is_relative_to(records.resolve()), f"Unsafe supporting record: {relative}")
+        with candidate.open("rb") as source:
+            require(hashlib.file_digest(source, "sha256").hexdigest() == expected,
+                    f"SHA-256 mismatch for {relative}")
+    checksum_lines = (records / "SHA256SUMS.txt").read_text(encoding="ascii").splitlines()
+    require(set(checksum_lines) == {f"{a['sha256']}  {a['file']}" for a in assets},
+            "The published checksum list differs from the reviewed products")
+    print(f"Verified {len(paths)} reviewed products and {len(support)} supporting records", file=sys.stderr)
+    return paths
+
+
+def create_draft(paths, records, tag, repository):
+    archive_root = Path(__file__).resolve().parents[1]
+    require(re.fullmatch(r"v\d+\.\d+\.\d+", tag) is not None, "Expected a stable version tag")
+    relative = records.resolve().relative_to(archive_root)
+    require(relative.as_posix() == f"docs/releases/{tag}", "The records must be under their versioned directory")
+    git = ["git", "-C", str(archive_root)]
+    committed = subprocess.check_output([*git, "show", f"refs/tags/{tag}:{relative.as_posix()}/release-manifest.json"])
+    require(committed == (records / "release-manifest.json").read_bytes(), "Tagged release records changed")
+    for name, expected in json.loads(committed)["supporting_files"].items():
+        body = subprocess.check_output([*git, "show", f"refs/tags/{tag}:{relative.as_posix()}/{name}"])
+        require(hashlib.sha256(body).hexdigest() == expected, f"Tagged supporting record differs: {name}")
+    local_commit = subprocess.check_output([*git, "rev-list", "-n", "1", f"refs/tags/{tag}"], text=True).strip()
+    remote_commit = subprocess.check_output(["gh", "api", f"repos/{repository}/commits/{tag}", "--jq", ".sha"],
+                                            text=True).strip()
+    require(local_commit == remote_commit, "The protected GitHub tag does not match the local tag")
+    subprocess.run(["gh", "release", "create", tag, *map(str, paths), "--verify-tag", "--draft",
+                    "--notes-file", str(records / "RELEASE-NOTES.md"), "--title", f"JZH-MT-Core {tag}",
+                    "--repo", repository], check=True)
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("source", type=Path)
     parser.add_argument("tag")
     parser.add_argument("repository")
     parser.add_argument("--records", type=Path)
+    parser.add_argument("--grouped", action="store_true", help="Verify product-only uploads against tagged records")
+    parser.add_argument("--create-draft", action="store_true", help="Create a reviewed GitHub draft after verifying")
     args = parser.parse_args()
-    assets = verify(args.source, args.tag, args.repository, args.records)
+    if args.grouped and not args.records:
+        parser.error("--grouped requires --records")
+    if args.create_draft and not args.grouped:
+        parser.error("--create-draft requires --grouped")
+    assets = (verify_grouped_release(args.source, args.records, args.tag, args.repository) if args.grouped
+              else verify(args.source, args.tag, args.repository, args.records))
+    if args.create_draft:
+        create_draft(assets, args.records, args.tag, args.repository)
     if args.records:
         for path in assets:
             print(path)

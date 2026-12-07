@@ -14,4 +14,6 @@ JZH-MT-Core ships complete clients for Windows and Android with a shared Mihomo/
 
 [Stable release](https://github.com/Jiang831/JZH-MT-Core-Release/releases/tag/v1.0.0) · [Checksums](docs/releases/v1.0.0/SHA256SUMS.txt) · [Corresponding source and licenses](docs/releases/v1.0.0/README.md)
 
+[Upstream checks and release maintenance](docs/MAINTENANCE.md)
+
 Windows uses Clash Verge Rev. The Android app builds on ClashMetaForAndroid and incorporates the ClashMeta-T Android adaptations. This project is an independent third-party distribution.
