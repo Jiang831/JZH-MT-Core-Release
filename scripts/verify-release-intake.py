@@ -210,8 +210,8 @@ if __name__ == "__main__":
     args = parser.parse_args()
     if args.grouped and not args.records:
         parser.error("--grouped requires --records")
-    if args.publish_reviewed and not args.create_draft:
-        parser.error("--publish-reviewed requires --create-draft")
+    if args.publish_reviewed and (not args.create_draft or args.repository != "Jiang831/JZH-MT-Core-Release"):
+        parser.error("--publish-reviewed requires --create-draft in the official JZH-MT-Core release repository")
     if args.create_draft and not args.grouped:
         parser.error("--create-draft requires --grouped")
     assets = (verify_grouped_release(args.source, args.records, args.tag, args.repository) if args.grouped
