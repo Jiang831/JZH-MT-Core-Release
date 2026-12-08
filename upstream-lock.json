@@ -14,8 +14,8 @@
   },
   "clash_verge_service": {
     "repo": "clash-verge-rev/clash-verge-service-ipc",
-    "tag": "v2.7.7",
-    "commit": "3ed29700b093190b5e7addcaa892e77f172af544",
+    "tag": "v2.8.2",
+    "commit": "3e06ff153e9cb19ae20e0a61f861b371d3f7b2aa",
     "scope": "windows"
   },
   "mihomo": {

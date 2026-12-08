@@ -1,0 +1,49 @@
+{
+  "status": "VM_RUNTIME_PASS",
+  "windows_build": "26300",
+  "installer_sha256": "bf17e80cf5a542504a39541e2cf7459ebe89b8e7c99b8bd84b9ea99050052854",
+  "running_service_sha256": "03c8c5360a58ab35c2788379b56b0f54abb60333b272cc331970f3e5a170a001",
+  "core_sha256": "de3c4eb1a6e02226a326a782265d10900ec8d10d9ffe51f160fce45b70cf3570",
+  "receipt_sha256": "289125da17c573b7b2bd05acbb4741e002fade4b892119fe2a0acf8067bf2621",
+  "checkpoint_sha256": "9aa6cd8ce6e407f8128da336a2e64801f137e3c34542ff6481adb615f61e509f",
+  "profile_inputs_preserved": 27,
+  "scm_operations": [
+    {
+      "operation": "stop",
+      "exit_code": 0,
+      "before": "Running",
+      "after": "Stopped"
+    },
+    {
+      "operation": "start",
+      "exit_code": 0,
+      "before": "Stopped",
+      "after": "Running"
+    },
+    {
+      "operation": "stop",
+      "exit_code": 0,
+      "before": "Running",
+      "after": "Stopped"
+    },
+    {
+      "operation": "start",
+      "exit_code": 0,
+      "before": "Stopped",
+      "after": "Running"
+    }
+  ],
+  "runtime": {
+    "service_tun_traffic": "PASS",
+    "running_core": "SERVICE_CORE_PASS",
+    "boot_recovery": "SERVICE_CORE_RUNNING_AFTER_REBOOT"
+  },
+  "raw_runtime_status": "FAIL",
+  "raw_failure_stage": "GUEST_LINK_CYCLE",
+  "review": "Windows PowerShell 5.1 serialized an unconfigured optional link peer as a truthy empty object. The runner had completed its domain-independent TUN, verified service/core and reboot assertions. No new Tailnet evidence is attributed to this receipt.",
+  "tailnet_basis": {
+    "kind": "UNCHANGED_GO_CORE_R11_TAILNET",
+    "receipt_sha256": "f18e3b382e3aa0cfe0d46de4855ac5e668052be9f7f7d113d59cda594a0bca32",
+    "tested_installer_sha256": "23d648e91a03923487cebc0dc09209725508eb759cc8d0b76d757852d2f1e618"
+  }
+}

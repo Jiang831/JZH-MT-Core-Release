@@ -1,0 +1,2498 @@
+{
+  "maven": [
+    {
+      "coordinate": "androidx.activity:activity",
+      "version": "1.9.0",
+      "declared": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "notices": []
+    },
+    {
+      "coordinate": "androidx.activity:activity-ktx",
+      "version": "1.9.0",
+      "declared": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "notices": []
+    },
+    {
+      "coordinate": "androidx.annotation:annotation",
+      "version": "1.8.1",
+      "declared": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "notices": []
+    },
+    {
+      "coordinate": "androidx.annotation:annotation-experimental",
+      "version": "1.4.1",
+      "declared": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "notices": []
+    },
+    {
+      "coordinate": "androidx.annotation:annotation-jvm",
+      "version": "1.8.1",
+      "declared": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "notices": []
+    },
+    {
+      "coordinate": "androidx.appcompat:appcompat",
+      "version": "1.7.0",
+      "declared": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "notices": []
+    },
+    {
+      "coordinate": "androidx.appcompat:appcompat-resources",
+      "version": "1.7.0",
+      "declared": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "notices": []
+    },
+    {
+      "coordinate": "androidx.arch.core:core-common",
+      "version": "2.2.0",
+      "declared": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "notices": []
+    },
+    {
+      "coordinate": "androidx.arch.core:core-runtime",
+      "version": "2.2.0",
+      "declared": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "notices": []
+    },
+    {
+      "coordinate": "androidx.camera:camera-camera2",
+      "version": "1.4.2",
+      "declared": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "notices": [
+        {
+          "file": "maven/androidx.camera/camera-camera2/1.4.2/META-INF/androidx/camera/camera-camera2/LICENSE.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0"
+        }
+      ]
+    },
+    {
+      "coordinate": "androidx.camera:camera-core",
+      "version": "1.4.2",
+      "declared": [
+        {
+          "name": "BSD License",
+          "url": "https://chromium.googlesource.com/libyuv/libyuv/+/refs/heads/main/README.chromium"
+        },
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "notices": [
+        {
+          "file": "maven/androidx.camera/camera-core/1.4.2/META-INF/androidx/camera/camera-core/LICENSE.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0"
+        }
+      ]
+    },
+    {
+      "coordinate": "androidx.camera:camera-lifecycle",
+      "version": "1.4.2",
+      "declared": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "notices": [
+        {
+          "file": "maven/androidx.camera/camera-lifecycle/1.4.2/META-INF/androidx/camera/camera-lifecycle/LICENSE.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0"
+        }
+      ]
+    },
+    {
+      "coordinate": "androidx.camera:camera-video",
+      "version": "1.4.2",
+      "declared": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "notices": [
+        {
+          "file": "maven/androidx.camera/camera-video/1.4.2/META-INF/androidx/camera/camera-video/LICENSE.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0"
+        }
+      ]
+    },
+    {
+      "coordinate": "androidx.camera:camera-view",
+      "version": "1.4.2",
+      "declared": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "notices": [
+        {
+          "file": "maven/androidx.camera/camera-view/1.4.2/META-INF/androidx/camera/camera-view/LICENSE.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0"
+        }
+      ]
+    },
+    {
+      "coordinate": "androidx.cardview:cardview",
+      "version": "1.0.0",
+      "declared": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "notices": []
+    },
+    {
+      "coordinate": "androidx.collection:collection",
+      "version": "1.4.2",
+      "declared": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "notices": []
+    },
+    {
+      "coordinate": "androidx.collection:collection-jvm",
+      "version": "1.4.2",
+      "declared": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "notices": []
+    },
+    {
+      "coordinate": "androidx.concurrent:concurrent-futures",
+      "version": "1.1.0",
+      "declared": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "notices": []
+    },
+    {
+      "coordinate": "androidx.concurrent:concurrent-futures-ktx",
+      "version": "1.1.0",
+      "declared": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "notices": []
+    },
+    {
+      "coordinate": "androidx.constraintlayout:constraintlayout",
+      "version": "2.0.1",
+      "declared": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "notices": []
+    },
+    {
+      "coordinate": "androidx.constraintlayout:constraintlayout-solver",
+      "version": "2.0.1",
+      "declared": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "notices": []
+    },
+    {
+      "coordinate": "androidx.coordinatorlayout:coordinatorlayout",
+      "version": "1.2.0",
+      "declared": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "notices": []
+    },
+    {
+      "coordinate": "androidx.core:core",
+      "version": "1.16.0",
+      "declared": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "notices": [
+        {
+          "file": "maven/androidx.core/core/1.16.0/META-INF/androidx/core/core/LICENSE.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0"
+        }
+      ]
+    },
+    {
+      "coordinate": "androidx.core:core-ktx",
+      "version": "1.16.0",
+      "declared": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "notices": [
+        {
+          "file": "maven/androidx.core/core-ktx/1.16.0/META-INF/androidx/core/core-ktx/LICENSE.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0"
+        }
+      ]
+    },
+    {
+      "coordinate": "androidx.core:core-viewtree",
+      "version": "1.0.0",
+      "declared": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "notices": [
+        {
+          "file": "maven/androidx.core/core-viewtree/1.0.0/META-INF/androidx/core/core-viewtree/LICENSE.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0"
+        }
+      ]
+    },
+    {
+      "coordinate": "androidx.cursoradapter:cursoradapter",
+      "version": "1.0.0",
+      "declared": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "notices": []
+    },
+    {
+      "coordinate": "androidx.customview:customview",
+      "version": "1.1.0",
+      "declared": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "notices": []
+    },
+    {
+      "coordinate": "androidx.databinding:databinding-adapters",
+      "version": "8.8.0",
+      "declared": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "notices": []
+    },
+    {
+      "coordinate": "androidx.databinding:databinding-common",
+      "version": "8.8.0",
+      "declared": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "notices": []
+    },
+    {
+      "coordinate": "androidx.databinding:databinding-ktx",
+      "version": "8.8.0",
+      "declared": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "notices": []
+    },
+    {
+      "coordinate": "androidx.databinding:databinding-runtime",
+      "version": "8.8.0",
+      "declared": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "notices": []
+    },
+    {
+      "coordinate": "androidx.databinding:viewbinding",
+      "version": "8.8.0",
+      "declared": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "notices": []
+    },
+    {
+      "coordinate": "androidx.documentfile:documentfile",
+      "version": "1.0.0",
+      "declared": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "notices": []
+    },
+    {
+      "coordinate": "androidx.drawerlayout:drawerlayout",
+      "version": "1.1.1",
+      "declared": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "notices": []
+    },
+    {
+      "coordinate": "androidx.dynamicanimation:dynamicanimation",
+      "version": "1.0.0",
+      "declared": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "notices": []
+    },
+    {
+      "coordinate": "androidx.emoji2:emoji2",
+      "version": "1.3.0",
+      "declared": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "notices": []
+    },
+    {
+      "coordinate": "androidx.emoji2:emoji2-views-helper",
+      "version": "1.3.0",
+      "declared": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "notices": []
+    },
+    {
+      "coordinate": "androidx.exifinterface:exifinterface",
+      "version": "1.3.2",
+      "declared": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "notices": []
+    },
+    {
+      "coordinate": "androidx.fragment:fragment",
+      "version": "1.5.4",
+      "declared": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "notices": []
+    },
+    {
+      "coordinate": "androidx.interpolator:interpolator",
+      "version": "1.0.0",
+      "declared": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "notices": []
+    },
+    {
+      "coordinate": "androidx.legacy:legacy-support-core-utils",
+      "version": "1.0.0",
+      "declared": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "notices": []
+    },
+    {
+      "coordinate": "androidx.lifecycle:lifecycle-common",
+      "version": "2.6.2",
+      "declared": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "notices": []
+    },
+    {
+      "coordinate": "androidx.lifecycle:lifecycle-livedata",
+      "version": "2.6.2",
+      "declared": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "notices": []
+    },
+    {
+      "coordinate": "androidx.lifecycle:lifecycle-livedata-core",
+      "version": "2.6.2",
+      "declared": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "notices": []
+    },
+    {
+      "coordinate": "androidx.lifecycle:lifecycle-process",
+      "version": "2.6.2",
+      "declared": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "notices": []
+    },
+    {
+      "coordinate": "androidx.lifecycle:lifecycle-runtime",
+      "version": "2.6.2",
+      "declared": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "notices": []
+    },
+    {
+      "coordinate": "androidx.lifecycle:lifecycle-runtime-ktx",
+      "version": "2.6.2",
+      "declared": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "notices": []
+    },
+    {
+      "coordinate": "androidx.lifecycle:lifecycle-service",
+      "version": "2.6.2",
+      "declared": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "notices": []
+    },
+    {
+      "coordinate": "androidx.lifecycle:lifecycle-viewmodel",
+      "version": "2.6.2",
+      "declared": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "notices": []
+    },
+    {
+      "coordinate": "androidx.lifecycle:lifecycle-viewmodel-ktx",
+      "version": "2.6.2",
+      "declared": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "notices": []
+    },
+    {
+      "coordinate": "androidx.lifecycle:lifecycle-viewmodel-savedstate",
+      "version": "2.6.2",
+      "declared": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "notices": []
+    },
+    {
+      "coordinate": "androidx.loader:loader",
+      "version": "1.0.0",
+      "declared": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "notices": []
+    },
+    {
+      "coordinate": "androidx.localbroadcastmanager:localbroadcastmanager",
+      "version": "1.0.0",
+      "declared": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "notices": []
+    },
+    {
+      "coordinate": "androidx.print:print",
+      "version": "1.0.0",
+      "declared": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "notices": []
+    },
+    {
+      "coordinate": "androidx.profileinstaller:profileinstaller",
+      "version": "1.3.1",
+      "declared": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "notices": []
+    },
+    {
+      "coordinate": "androidx.recyclerview:recyclerview",
+      "version": "1.2.1",
+      "declared": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "notices": []
+    },
+    {
+      "coordinate": "androidx.resourceinspection:resourceinspection-annotation",
+      "version": "1.0.1",
+      "declared": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "notices": []
+    },
+    {
+      "coordinate": "androidx.room:room-common",
+      "version": "2.4.2",
+      "declared": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "notices": []
+    },
+    {
+      "coordinate": "androidx.room:room-ktx",
+      "version": "2.4.2",
+      "declared": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "notices": []
+    },
+    {
+      "coordinate": "androidx.room:room-runtime",
+      "version": "2.4.2",
+      "declared": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "notices": []
+    },
+    {
+      "coordinate": "androidx.savedstate:savedstate",
+      "version": "1.2.1",
+      "declared": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "notices": []
+    },
+    {
+      "coordinate": "androidx.savedstate:savedstate-ktx",
+      "version": "1.2.1",
+      "declared": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "notices": []
+    },
+    {
+      "coordinate": "androidx.sqlite:sqlite",
+      "version": "2.2.0",
+      "declared": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "notices": []
+    },
+    {
+      "coordinate": "androidx.sqlite:sqlite-framework",
+      "version": "2.2.0",
+      "declared": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "notices": []
+    },
+    {
+      "coordinate": "androidx.startup:startup-runtime",
+      "version": "1.1.1",
+      "declared": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "notices": []
+    },
+    {
+      "coordinate": "androidx.tracing:tracing",
+      "version": "1.2.0",
+      "declared": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "notices": []
+    },
+    {
+      "coordinate": "androidx.tracing:tracing-ktx",
+      "version": "1.2.0",
+      "declared": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "notices": []
+    },
+    {
+      "coordinate": "androidx.transition:transition",
+      "version": "1.2.0",
+      "declared": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "notices": []
+    },
+    {
+      "coordinate": "androidx.vectordrawable:vectordrawable",
+      "version": "1.1.0",
+      "declared": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "notices": []
+    },
+    {
+      "coordinate": "androidx.vectordrawable:vectordrawable-animated",
+      "version": "1.1.0",
+      "declared": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "notices": []
+    },
+    {
+      "coordinate": "androidx.versionedparcelable:versionedparcelable",
+      "version": "1.1.1",
+      "declared": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "notices": []
+    },
+    {
+      "coordinate": "androidx.viewpager2:viewpager2",
+      "version": "1.0.0",
+      "declared": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "notices": []
+    },
+    {
+      "coordinate": "androidx.viewpager:viewpager",
+      "version": "1.0.0",
+      "declared": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "notices": []
+    },
+    {
+      "coordinate": "com.github.kr328.kaidl:kaidl-runtime",
+      "version": "1.15",
+      "declared": [
+        {
+          "name": "MIT License",
+          "url": "http://www.opensource.org/licenses/mit-license.php"
+        }
+      ],
+      "notices": []
+    },
+    {
+      "coordinate": "com.google.android.material:material",
+      "version": "1.6.1",
+      "declared": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "notices": []
+    },
+    {
+      "coordinate": "com.google.auto.value:auto-value-annotations",
+      "version": "1.6.3",
+      "declared": [
+        {
+          "name": "Apache-2.0",
+          "basis": "same-version Maven Central source headers"
+        }
+      ],
+      "notices": [
+        {
+          "file": "maven/com.google.auto.value/auto-value-annotations/1.6.3/source-headers/com/google/auto/value/AutoAnnotation.java.txt",
+          "sha256": "4df89fb07d736d4c95bdb85679cc0951fa15e2fe648d94dfe7bf556477372fcc"
+        },
+        {
+          "file": "maven/com.google.auto.value/auto-value-annotations/1.6.3/source-headers/com/google/auto/value/processor/AutoValueOrOneOfTemplateVars.java.txt",
+          "sha256": "c3d962f28f9ebd5e0b1e3f2b9e88fdb16054e031d7f0678637bd3ac4cb5544c5"
+        },
+        {
+          "file": "maven/com.google.auto.value/auto-value-annotations/1.6.3/source-headers/com/google/auto/value/processor/TypeMirrorSet.java.txt",
+          "sha256": "9f8e10930ade4d7338dff021904e24c5023db7b3c4554394d26533cf571c68d2"
+        },
+        {
+          "file": "maven/com.google.auto.value/auto-value-annotations/1.6.3/source-headers/com/google/auto/value/processor/GwtCompatibility.java.txt",
+          "sha256": "9f8e10930ade4d7338dff021904e24c5023db7b3c4554394d26533cf571c68d2"
+        },
+        {
+          "file": "maven/com.google.auto.value/auto-value-annotations/1.6.3/source-headers/com/google/auto/value/processor/PropertyNames.java.txt",
+          "sha256": "c3d962f28f9ebd5e0b1e3f2b9e88fdb16054e031d7f0678637bd3ac4cb5544c5"
+        },
+        {
+          "file": "maven/com.google.auto.value/auto-value-annotations/1.6.3/source-headers/com/google/auto/value/processor/Optionalish.java.txt",
+          "sha256": "9f297696855a3d5c6c5527dae5b5d7cfdbd4ecfe4b1291edf269a0ae427e4f26"
+        },
+        {
+          "file": "maven/com.google.auto.value/auto-value-annotations/1.6.3/source-headers/com/google/auto/value/processor/ClassNames.java.txt",
+          "sha256": "c3d962f28f9ebd5e0b1e3f2b9e88fdb16054e031d7f0678637bd3ac4cb5544c5"
+        },
+        {
+          "file": "maven/com.google.auto.value/auto-value-annotations/1.6.3/source-headers/com/google/auto/value/processor/AnnotationOutput.java.txt",
+          "sha256": "9f8e10930ade4d7338dff021904e24c5023db7b3c4554394d26533cf571c68d2"
+        },
+        {
+          "file": "maven/com.google.auto.value/auto-value-annotations/1.6.3/source-headers/com/google/auto/value/processor/AutoValueProcessor.java.txt",
+          "sha256": "7acd81272f678a33e04c320a53c33e87e2b73d7009c344c36a252b8ed57388d8"
+        },
+        {
+          "file": "maven/com.google.auto.value/auto-value-annotations/1.6.3/source-headers/com/google/auto/value/processor/BuilderSpec.java.txt",
+          "sha256": "9f8e10930ade4d7338dff021904e24c5023db7b3c4554394d26533cf571c68d2"
+        },
+        {
+          "file": "maven/com.google.auto.value/auto-value-annotations/1.6.3/source-headers/com/google/auto/value/processor/AutoAnnotationProcessor.java.txt",
+          "sha256": "9f8e10930ade4d7338dff021904e24c5023db7b3c4554394d26533cf571c68d2"
+        },
+        {
+          "file": "maven/com.google.auto.value/auto-value-annotations/1.6.3/source-headers/com/google/auto/value/processor/GwtSerialization.java.txt",
+          "sha256": "9f8e10930ade4d7338dff021904e24c5023db7b3c4554394d26533cf571c68d2"
+        },
+        {
+          "file": "maven/com.google.auto.value/auto-value-annotations/1.6.3/source-headers/com/google/auto/value/processor/AutoValueOrOneOfProcessor.java.txt",
+          "sha256": "c3d962f28f9ebd5e0b1e3f2b9e88fdb16054e031d7f0678637bd3ac4cb5544c5"
+        },
+        {
+          "file": "maven/com.google.auto.value/auto-value-annotations/1.6.3/source-headers/com/google/auto/value/processor/AutoOneOfProcessor.java.txt",
+          "sha256": "c3d962f28f9ebd5e0b1e3f2b9e88fdb16054e031d7f0678637bd3ac4cb5544c5"
+        },
+        {
+          "file": "maven/com.google.auto.value/auto-value-annotations/1.6.3/source-headers/com/google/auto/value/processor/AutoOneOfTemplateVars.java.txt",
+          "sha256": "c3d962f28f9ebd5e0b1e3f2b9e88fdb16054e031d7f0678637bd3ac4cb5544c5"
+        },
+        {
+          "file": "maven/com.google.auto.value/auto-value-annotations/1.6.3/source-headers/com/google/auto/value/processor/TypeSimplifier.java.txt",
+          "sha256": "7acd81272f678a33e04c320a53c33e87e2b73d7009c344c36a252b8ed57388d8"
+        },
+        {
+          "file": "maven/com.google.auto.value/auto-value-annotations/1.6.3/source-headers/com/google/auto/value/processor/ErrorReporter.java.txt",
+          "sha256": "9f8e10930ade4d7338dff021904e24c5023db7b3c4554394d26533cf571c68d2"
+        },
+        {
+          "file": "maven/com.google.auto.value/auto-value-annotations/1.6.3/source-headers/com/google/auto/value/processor/AutoAnnotationTemplateVars.java.txt",
+          "sha256": "9f8e10930ade4d7338dff021904e24c5023db7b3c4554394d26533cf571c68d2"
+        },
+        {
+          "file": "maven/com.google.auto.value/auto-value-annotations/1.6.3/source-headers/com/google/auto/value/processor/AutoValueBuilderProcessor.java.txt",
+          "sha256": "9f8e10930ade4d7338dff021904e24c5023db7b3c4554394d26533cf571c68d2"
+        },
+        {
+          "file": "maven/com.google.auto.value/auto-value-annotations/1.6.3/source-headers/com/google/auto/value/processor/AutoValueTemplateVars.java.txt",
+          "sha256": "7acd81272f678a33e04c320a53c33e87e2b73d7009c344c36a252b8ed57388d8"
+        },
+        {
+          "file": "maven/com.google.auto.value/auto-value-annotations/1.6.3/source-headers/com/google/auto/value/processor/BuilderMethodClassifier.java.txt",
+          "sha256": "77372ee5a6869554bc2f6aacfc4fd9c0342cc15d7f6b81fac84f043b5eebc8ef"
+        },
+        {
+          "file": "maven/com.google.auto.value/auto-value-annotations/1.6.3/source-headers/com/google/auto/value/processor/MissingTypeException.java.txt",
+          "sha256": "9f8e10930ade4d7338dff021904e24c5023db7b3c4554394d26533cf571c68d2"
+        },
+        {
+          "file": "maven/com.google.auto.value/auto-value-annotations/1.6.3/source-headers/com/google/auto/value/processor/TemplateVars.java.txt",
+          "sha256": "9f8e10930ade4d7338dff021904e24c5023db7b3c4554394d26533cf571c68d2"
+        },
+        {
+          "file": "maven/com.google.auto.value/auto-value-annotations/1.6.3/source-headers/com/google/auto/value/processor/PropertyBuilderClassifier.java.txt",
+          "sha256": "743935bcd5c6c0ba10f2d6c6cc507ac99a6acde2722781bb6d7d539bccc9abf6"
+        },
+        {
+          "file": "maven/com.google.auto.value/auto-value-annotations/1.6.3/source-headers/com/google/auto/value/processor/EclipseHack.java.txt",
+          "sha256": "f129b53b8ebd3dd2b4e0d0be34fa9abbaca6a0c2e1d61674f35d0c4a35f44ac3"
+        },
+        {
+          "file": "maven/com.google.auto.value/auto-value-annotations/1.6.3/source-headers/com/google/auto/value/processor/TypeEncoder.java.txt",
+          "sha256": "71714d68bf0d7cb243cd7c7af7114924c8592c1bb873b1a05e46e18a2da8d7a0"
+        },
+        {
+          "file": "maven/com.google.auto.value/auto-value-annotations/1.6.3/source-headers/com/google/auto/value/processor/Reformatter.java.txt",
+          "sha256": "7d261ea313b3b97e7e05ec3e6a46a0c42d0c86bf78606471803475c93bb7b2fb"
+        },
+        {
+          "file": "maven/com.google.auto.value/auto-value-annotations/1.6.3/source-headers/com/google/auto/value/processor/package-info.java.txt",
+          "sha256": "d6cbe35c9fe59e8b78a7eead20e148c8c27823f1045337abd1ec30e15ea5c576"
+        },
+        {
+          "file": "maven/com.google.auto.value/auto-value-annotations/1.6.3/source-headers/com/google/auto/value/processor/AbortProcessingException.java.txt",
+          "sha256": "9f8e10930ade4d7338dff021904e24c5023db7b3c4554394d26533cf571c68d2"
+        },
+        {
+          "file": "maven/com.google.auto.value/auto-value-annotations/1.6.3/source-headers/com/google/auto/value/processor/JavaScanner.java.txt",
+          "sha256": "77372ee5a6869554bc2f6aacfc4fd9c0342cc15d7f6b81fac84f043b5eebc8ef"
+        },
+        {
+          "file": "maven/com.google.auto.value/auto-value-annotations/1.6.3/source-headers/com/google/auto/value/processor/ExtensionContext.java.txt",
+          "sha256": "30bb6e696df31669010f38d8e8c939172a84fc54bdc34ea381f56b2c4edd8f5b"
+        },
+        {
+          "file": "maven/com.google.auto.value/auto-value-annotations/1.6.3/source-headers/com/google/auto/value/processor/SimpleMethod.java.txt",
+          "sha256": "c3d962f28f9ebd5e0b1e3f2b9e88fdb16054e031d7f0678637bd3ac4cb5544c5"
+        },
+        {
+          "file": "maven/com.google.auto.value/auto-value-annotations/1.6.3/source-headers/com/google/auto/value/extension/AutoValueExtension.java.txt",
+          "sha256": "30bb6e696df31669010f38d8e8c939172a84fc54bdc34ea381f56b2c4edd8f5b"
+        },
+        {
+          "file": "maven/com.google.auto.value/auto-value-annotations/1.6.3/source-headers/com/google/auto/value/extension/memoized/processor/ClassNames.java.txt",
+          "sha256": "71714d68bf0d7cb243cd7c7af7114924c8592c1bb873b1a05e46e18a2da8d7a0"
+        },
+        {
+          "file": "maven/com.google.auto.value/auto-value-annotations/1.6.3/source-headers/com/google/auto/value/extension/memoized/processor/MemoizeExtension.java.txt",
+          "sha256": "743935bcd5c6c0ba10f2d6c6cc507ac99a6acde2722781bb6d7d539bccc9abf6"
+        },
+        {
+          "file": "maven/com.google.auto.value/auto-value-annotations/1.6.3/source-headers/com/google/auto/value/extension/memoized/processor/MemoizedValidator.java.txt",
+          "sha256": "71714d68bf0d7cb243cd7c7af7114924c8592c1bb873b1a05e46e18a2da8d7a0"
+        },
+        {
+          "file": "maven/com.google.auto.value/auto-value-annotations/1.6.3/source-headers/com/google/auto/value/extension/memoized/Memoized.java.txt",
+          "sha256": "743935bcd5c6c0ba10f2d6c6cc507ac99a6acde2722781bb6d7d539bccc9abf6"
+        },
+        {
+          "file": "maven/com.google.auto.value/auto-value-annotations/1.6.3/source-headers/com/google/auto/value/AutoOneOf.java.txt",
+          "sha256": "c3d962f28f9ebd5e0b1e3f2b9e88fdb16054e031d7f0678637bd3ac4cb5544c5"
+        },
+        {
+          "file": "maven/com.google.auto.value/auto-value-annotations/1.6.3/source-headers/com/google/auto/value/AutoValue.java.txt",
+          "sha256": "13a9f5e59d47af5765d7cbac46037e8a5fcc314932e7d1013998865c9a54d0bf"
+        }
+      ]
+    },
+    {
+      "coordinate": "com.google.guava:listenablefuture",
+      "version": "1.0",
+      "declared": [
+        {
+          "name": "Apache-2.0",
+          "basis": "same-version Maven Central source headers"
+        }
+      ],
+      "notices": [
+        {
+          "file": "maven/com.google.guava/listenablefuture/1.0/source-headers/com/google/common/util/concurrent/ListenableFuture.java.txt",
+          "sha256": "0632e9fc9c76edbfcee815f1fa46a5ce1decac53318fd3b9125fdcb6eec28f91"
+        }
+      ]
+    },
+    {
+      "coordinate": "com.google.zxing:core",
+      "version": "3.5.3",
+      "declared": [
+        {
+          "name": "Apache-2.0",
+          "basis": "ZXing upstream tag zxing-3.5.3"
+        }
+      ],
+      "notices": [
+        {
+          "file": "maven/com.google.zxing/core/3.5.3/LICENSE",
+          "sha256": "3f62881f0566227a24b12e5a754cc79f39aaa94883038e95c94812e1f50af42f"
+        }
+      ]
+    },
+    {
+      "coordinate": "dev.rikka.rikkax.preference:multiprocess",
+      "version": "1.0.0",
+      "declared": [
+        {
+          "name": "MIT License",
+          "url": "https://github.com/RikkaApps/RikkaX/blob/master/LICENSE"
+        }
+      ],
+      "notices": []
+    },
+    {
+      "coordinate": "org.jetbrains.kotlin:kotlin-stdlib",
+      "version": "2.1.21",
+      "declared": [
+        {
+          "name": "The Apache License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "notices": []
+    },
+    {
+      "coordinate": "org.jetbrains.kotlin:kotlin-stdlib-common",
+      "version": "2.1.21",
+      "declared": [
+        {
+          "name": "The Apache License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "notices": []
+    },
+    {
+      "coordinate": "org.jetbrains.kotlin:kotlin-stdlib-jdk7",
+      "version": "2.0.21",
+      "declared": [
+        {
+          "name": "The Apache License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "notices": []
+    },
+    {
+      "coordinate": "org.jetbrains.kotlin:kotlin-stdlib-jdk8",
+      "version": "2.0.21",
+      "declared": [
+        {
+          "name": "The Apache License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "notices": []
+    },
+    {
+      "coordinate": "org.jetbrains.kotlinx:kotlinx-coroutines-android",
+      "version": "1.10.1",
+      "declared": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "notices": []
+    },
+    {
+      "coordinate": "org.jetbrains.kotlinx:kotlinx-coroutines-bom",
+      "version": "1.10.1",
+      "declared": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "notices": []
+    },
+    {
+      "coordinate": "org.jetbrains.kotlinx:kotlinx-coroutines-core",
+      "version": "1.10.1",
+      "declared": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "notices": []
+    },
+    {
+      "coordinate": "org.jetbrains.kotlinx:kotlinx-coroutines-core-jvm",
+      "version": "1.10.1",
+      "declared": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "notices": []
+    },
+    {
+      "coordinate": "org.jetbrains.kotlinx:kotlinx-serialization-core",
+      "version": "1.3.3",
+      "declared": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "notices": []
+    },
+    {
+      "coordinate": "org.jetbrains.kotlinx:kotlinx-serialization-core-jvm",
+      "version": "1.3.3",
+      "declared": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "notices": []
+    },
+    {
+      "coordinate": "org.jetbrains.kotlinx:kotlinx-serialization-json",
+      "version": "1.3.3",
+      "declared": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "notices": []
+    },
+    {
+      "coordinate": "org.jetbrains.kotlinx:kotlinx-serialization-json-jvm",
+      "version": "1.3.3",
+      "declared": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "notices": []
+    },
+    {
+      "coordinate": "org.jetbrains:annotations",
+      "version": "23.0.0",
+      "declared": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "notices": []
+    },
+    {
+      "coordinate": "org.jspecify:jspecify",
+      "version": "1.0.0",
+      "declared": [
+        {
+          "name": "The Apache License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "notices": []
+    }
+  ],
+  "go": [
+    {
+      "name": "github.com/RyuaNerin/go-krypto",
+      "version": "v1.3.0",
+      "notices": [
+        {
+          "file": "go/github.com/RyuaNerin/go-krypto@v1.3.0/LICENSE",
+          "sha256": "c2d2b9696b1303056e763bf9669bfdb956deb2d30dc5503ae9cdab8ee228e59f"
+        }
+      ]
+    },
+    {
+      "name": "github.com/Yawning/aez",
+      "version": "v0.0.0-20211027044916-e49e68abd344",
+      "notices": [
+        {
+          "file": "go/github.com/Yawning/aez@v0.0.0-20211027044916-e49e68abd344/LICENSE",
+          "sha256": "7179683e8000e6bdc9bbc60d85edf0a4ac8e76f951857f54fcb775d5886f1309"
+        }
+      ]
+    },
+    {
+      "name": "github.com/ajg/form",
+      "version": "v1.7.1",
+      "notices": [
+        {
+          "file": "go/github.com/ajg/form@v1.7.1/LICENSE",
+          "sha256": "a66b5c17a29c5b28713fc55662593eb22fab1332d0060bdae5ff8c890e821c67"
+        }
+      ]
+    },
+    {
+      "name": "github.com/andybalholm/brotli",
+      "version": "v1.2.7",
+      "notices": [
+        {
+          "file": "go/github.com/andybalholm/brotli@v1.2.7/LICENSE",
+          "sha256": "3d180008e36922a4e8daec11c34c7af264fed5962d07924aea928c38e8663c94"
+        }
+      ]
+    },
+    {
+      "name": "github.com/bahlo/generic-list-go",
+      "version": "v0.2.0",
+      "notices": [
+        {
+          "file": "go/github.com/bahlo/generic-list-go@v0.2.0/LICENSE",
+          "sha256": "2d36597f7117c38b006835ae7f537487207d8ec407aa9d9980794b2030cbc067"
+        }
+      ]
+    },
+    {
+      "name": "github.com/bodgit/plumbing",
+      "version": "v1.3.0",
+      "notices": [
+        {
+          "file": "go/github.com/bodgit/plumbing@v1.3.0/LICENSE",
+          "sha256": "5c74848524ad9ff97892be1d05418853eab0ea95e7f59545ba44153ef2017425"
+        }
+      ]
+    },
+    {
+      "name": "github.com/bodgit/windows",
+      "version": "v1.0.1",
+      "notices": [
+        {
+          "file": "go/github.com/bodgit/windows@v1.0.1/LICENSE",
+          "sha256": "8e937a4f1e8d29fb77b8433044b21906774513e307153a53c68bd638c87a1b09"
+        }
+      ]
+    },
+    {
+      "name": "github.com/coreos/go-iptables",
+      "version": "v0.8.0",
+      "notices": [
+        {
+          "file": "go/github.com/coreos/go-iptables@v0.8.0/LICENSE",
+          "sha256": "73ba74dfaa520b49a401b5d21459a8523a146f3b7518a833eea5efa85130bf68"
+        },
+        {
+          "file": "go/github.com/coreos/go-iptables@v0.8.0/NOTICE",
+          "sha256": "572b159624f1898b40e9f09c9e4cfb65a595044960982aa95126bc28f7d1e6c0"
+        }
+      ]
+    },
+    {
+      "name": "github.com/dlclark/regexp2",
+      "version": "v1.12.0",
+      "notices": [
+        {
+          "file": "go/github.com/dlclark/regexp2@v1.12.0/LICENSE",
+          "sha256": "9be5d04bb4d706914d5bf943710da4afeb42048f7c529902fb57c82762a991a9"
+        }
+      ]
+    },
+    {
+      "name": "github.com/dunglas/httpsfv",
+      "version": "v1.0.2",
+      "notices": [
+        {
+          "file": "go/github.com/dunglas/httpsfv@v1.0.2/LICENSE",
+          "sha256": "2a5341732bde88aeb3b066492df6e15bf10d082761f9e3a251236ce80419d6ba"
+        }
+      ]
+    },
+    {
+      "name": "github.com/easytier/easytier/easytier-go",
+      "version": "v0.0.0-20261111015056-2abb1676b475",
+      "notices": [
+        {
+          "file": "go/github.com/easytier/easytier/easytier-go@v0.0.0-20261111015056-2abb1676b475/LICENSE",
+          "sha256": "e3a994d82e644b03a792a930f574002658412f62407f5fee083f2555c5f23118"
+        }
+      ]
+    },
+    {
+      "name": "github.com/enfein/mieru/v3",
+      "version": "v3.39.0",
+      "notices": [
+        {
+          "file": "go/github.com/enfein/mieru/v3@v3.39.0/LICENSE",
+          "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+        }
+      ]
+    },
+    {
+      "name": "github.com/ericlagergren/aegis",
+      "version": "v0.0.0-20250325060835-cd0defd64358",
+      "notices": [
+        {
+          "file": "go/github.com/ericlagergren/aegis@v0.0.0-20250325060835-cd0defd64358/LICENSE",
+          "sha256": "695d76be8e84ff48b57947fa07eab10ebe544cca4336f9a34fd22581c76d9147"
+        }
+      ]
+    },
+    {
+      "name": "github.com/ericlagergren/polyval",
+      "version": "v0.0.0-20220411101811-e25bc10ba391",
+      "notices": [
+        {
+          "file": "go/github.com/ericlagergren/polyval@v0.0.0-20220411101811-e25bc10ba391/LICENSE",
+          "sha256": "f2196c4078ad7e9a6c72a849175bd0a20b7bd7ea56a0df604d56695c8476ce3a"
+        }
+      ]
+    },
+    {
+      "name": "github.com/ericlagergren/siv",
+      "version": "v0.0.0-20220507050439-0b757b3aa5f1",
+      "notices": [
+        {
+          "file": "go/github.com/ericlagergren/siv@v0.0.0-20220507050439-0b757b3aa5f1/LICENSE",
+          "sha256": "c3a27477754df2a7b147105ff54807a010ef332928f50021075b94043543dba7"
+        }
+      ]
+    },
+    {
+      "name": "github.com/ericlagergren/subtle",
+      "version": "v0.0.0-20220507045147-890d697da010",
+      "notices": [
+        {
+          "file": "go/github.com/ericlagergren/subtle@v0.0.0-20220507045147-890d697da010/LICENSE",
+          "sha256": "c3a27477754df2a7b147105ff54807a010ef332928f50021075b94043543dba7"
+        }
+      ]
+    },
+    {
+      "name": "github.com/fsnotify/fsnotify",
+      "version": "v1.9.0",
+      "notices": [
+        {
+          "file": "go/github.com/fsnotify/fsnotify@v1.9.0/LICENSE",
+          "sha256": "2dfbe6d2b5eb18b55148f3805d88648a09e0d17e38428123259afb08c8996e37"
+        }
+      ]
+    },
+    {
+      "name": "github.com/fxamacker/cbor/v2",
+      "version": "v2.9.0",
+      "notices": [
+        {
+          "file": "go/github.com/fxamacker/cbor/v2@v2.9.0/LICENSE",
+          "sha256": "78cad457d5ea7318230f3d969d4cdf29cef45524a1fc8ca3a97646da1ad7a841"
+        }
+      ]
+    },
+    {
+      "name": "github.com/gaukas/godicttls",
+      "version": "v0.0.4",
+      "notices": [
+        {
+          "file": "go/github.com/gaukas/godicttls@v0.0.4/LICENSE",
+          "sha256": "ac089a3cb515b32ba1c8c2b401646527f55815a9022013693d515f2e2e4fb6ec"
+        }
+      ]
+    },
+    {
+      "name": "github.com/gobwas/httphead",
+      "version": "v0.1.0",
+      "notices": [
+        {
+          "file": "go/github.com/gobwas/httphead@v0.1.0/LICENSE",
+          "sha256": "7d168561ad5212bf5b3023d55cba37c9594eb011ba74445d99f82055be662589"
+        }
+      ]
+    },
+    {
+      "name": "github.com/gobwas/ws",
+      "version": "v1.5.0",
+      "notices": [
+        {
+          "file": "go/github.com/gobwas/ws@v1.5.0/LICENSE",
+          "sha256": "db823214b3ef18274418accda3812faac38a1545b8bd589aeb613a849b949c7a"
+        }
+      ]
+    },
+    {
+      "name": "github.com/gofrs/uuid/v5",
+      "version": "v5.4.0",
+      "notices": [
+        {
+          "file": "go/github.com/gofrs/uuid/v5@v5.4.0/LICENSE",
+          "sha256": "92a328e1d5f3269b42e2ce32b4494eafdb3132f204a911c5c95cf3d8465490e4"
+        }
+      ]
+    },
+    {
+      "name": "github.com/golang/groupcache",
+      "version": "v0.0.0-20241129210726-2c02b8208cf8",
+      "notices": [
+        {
+          "file": "go/github.com/golang/groupcache@v0.0.0-20241129210726-2c02b8208cf8/LICENSE",
+          "sha256": "73ba74dfaa520b49a401b5d21459a8523a146f3b7518a833eea5efa85130bf68"
+        }
+      ]
+    },
+    {
+      "name": "github.com/golang/snappy",
+      "version": "v1.0.0",
+      "notices": [
+        {
+          "file": "go/github.com/golang/snappy@v1.0.0/LICENSE",
+          "sha256": "f69f157b0be75da373605dbc8bbf142e8924ee82d8f44f11bcaf351335bf98cf"
+        }
+      ]
+    },
+    {
+      "name": "github.com/google/btree",
+      "version": "v1.1.3",
+      "notices": [
+        {
+          "file": "go/github.com/google/btree@v1.1.3/LICENSE",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        }
+      ]
+    },
+    {
+      "name": "github.com/google/pprof",
+      "version": "v0.0.0-20240727154555-813a5fbdbec8",
+      "notices": [
+        {
+          "file": "go/github.com/google/pprof@v0.0.0-20240727154555-813a5fbdbec8/LICENSE",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        }
+      ]
+    },
+    {
+      "name": "github.com/hashicorp/golang-lru/v2",
+      "version": "v2.0.7",
+      "notices": [
+        {
+          "file": "go/github.com/hashicorp/golang-lru/v2@v2.0.7/LICENSE",
+          "sha256": "6c7088eb877b5d7e6e0e9d27e822ea25fcda2e83f9eba59bb5f1418a656796e0"
+        }
+      ]
+    },
+    {
+      "name": "github.com/insomniacslk/dhcp",
+      "version": "v0.0.0-20260719225207-c76316d4aa82",
+      "notices": [
+        {
+          "file": "go/github.com/insomniacslk/dhcp@v0.0.0-20260719225207-c76316d4aa82/LICENSE",
+          "sha256": "d034f64d0e3a12eec92e6d98ee6a0b1ee36f2a751aa96e9485fdd3a1280a6af1"
+        }
+      ]
+    },
+    {
+      "name": "github.com/josharian/native",
+      "version": "v1.1.0",
+      "notices": [
+        {
+          "file": "go/github.com/josharian/native@v1.1.0/license",
+          "sha256": "ad2395352be6234aaee97b4c99eb2b290c81022c08238cdee45ed0b47ed18651"
+        }
+      ]
+    },
+    {
+      "name": "github.com/klauspost/compress",
+      "version": "v1.20.2",
+      "notices": [
+        {
+          "file": "go/github.com/klauspost/compress@v1.20.2/LICENSE",
+          "sha256": "0d9e582ee4bff57bf1189c9e514e6da7ce277f9cd3bc2d488b22fbb39a6d87cf"
+        }
+      ]
+    },
+    {
+      "name": "github.com/klauspost/cpuid/v2",
+      "version": "v2.2.6",
+      "notices": [
+        {
+          "file": "go/github.com/klauspost/cpuid/v2@v2.2.6/LICENSE",
+          "sha256": "5d966570d7a442d4e969892860a914e542c97f262c873baee8f0aa48e1f40212"
+        }
+      ]
+    },
+    {
+      "name": "github.com/klauspost/reedsolomon",
+      "version": "v1.12.3",
+      "notices": [
+        {
+          "file": "go/github.com/klauspost/reedsolomon@v1.12.3/LICENSE",
+          "sha256": "345aa942daa8c117669a85bd75f44a8364faceee962812ddb5a576977e0610ee"
+        }
+      ]
+    },
+    {
+      "name": "github.com/mdlayher/netlink",
+      "version": "v1.7.2",
+      "notices": [
+        {
+          "file": "go/github.com/mdlayher/netlink@v1.7.2/LICENSE.md",
+          "sha256": "fc7c6fc520ba7d8bded1f601c13ed3918709b13e8b45c37820fdeddaecc9992a"
+        }
+      ]
+    },
+    {
+      "name": "github.com/mdlayher/socket",
+      "version": "v0.5.1",
+      "notices": [
+        {
+          "file": "go/github.com/mdlayher/socket@v0.5.1/LICENSE.md",
+          "sha256": "7ac20f598f63dfd35c7c6c3844073af0bebfa436cfe58b91af9ac17cd727ea42"
+        }
+      ]
+    },
+    {
+      "name": "github.com/metacubex/age",
+      "version": "v0.0.0-20260603010618-28d156b4ea78",
+      "notices": [
+        {
+          "file": "go/github.com/metacubex/age@v0.0.0-20260603010618-28d156b4ea78/LICENSE",
+          "sha256": "c5d65279d02955c0fc2294ae417c3add650d228f4f5c82bd6d531fc26c89cd96"
+        }
+      ]
+    },
+    {
+      "name": "github.com/metacubex/amneziawg-go",
+      "version": "v0.0.0-20260908071407-0c1c6f40ecd7",
+      "notices": [
+        {
+          "file": "go/github.com/metacubex/amneziawg-go@v0.0.0-20260908071407-0c1c6f40ecd7/LICENSE",
+          "sha256": "9ec168d1f4af53f293be8bd2e882588f0e35af0334292d4ca4e5ede84408420e"
+        }
+      ]
+    },
+    {
+      "name": "github.com/metacubex/ascon",
+      "version": "v0.1.0",
+      "notices": [
+        {
+          "file": "go/github.com/metacubex/ascon@v0.1.0/LICENSE",
+          "sha256": "47d99bd74dc14e248d1a4f0b7bcbbc5deec00df5041fdd30cbc8c75f890294b0"
+        }
+      ]
+    },
+    {
+      "name": "github.com/metacubex/bart",
+      "version": "v0.29.0",
+      "notices": [
+        {
+          "file": "go/github.com/metacubex/bart@v0.29.0/LICENSE",
+          "sha256": "8fc2dc86e3a004c34bf613d4f72365ca4c16a35d26fbc4ce1d8deac83c6eae15"
+        }
+      ]
+    },
+    {
+      "name": "github.com/metacubex/bbolt",
+      "version": "v0.0.0-20260706163408-d4ec34ad7c48",
+      "notices": [
+        {
+          "file": "go/github.com/metacubex/bbolt@v0.0.0-20260706163408-d4ec34ad7c48/LICENSE",
+          "sha256": "c15d721c37e277a11584547de6d618541501f7aa10c4e32a945a4f9ff36cb0f6"
+        }
+      ]
+    },
+    {
+      "name": "github.com/metacubex/blake3",
+      "version": "v0.1.0",
+      "notices": [
+        {
+          "file": "go/github.com/metacubex/blake3@v0.1.0/LICENSE",
+          "sha256": "7a576402565d51f9c0c7ee5a639aa91d49ed1a54c21a8d0b56f0d25e72d8b2f1"
+        }
+      ]
+    },
+    {
+      "name": "github.com/metacubex/chacha",
+      "version": "v0.1.5",
+      "notices": [
+        {
+          "file": "go/github.com/metacubex/chacha@v0.1.5/LICENSE",
+          "sha256": "3fac516804d269e044c071507def0677d614793776ac506e630337c63f1dcb77"
+        },
+        {
+          "file": "go/github.com/metacubex/chacha@v0.1.5/chachapoly1305/LICENSE",
+          "sha256": "dda83f2eec1dd997613aa628ddc96b0650ed2a3a63b6cd36f04282cce757f2a8"
+        },
+        {
+          "file": "go/github.com/metacubex/chacha@v0.1.5/poly1305/LICENSE",
+          "sha256": "16685415eddfc629886f470a177a55985da5d57d42610483f997634cc783e8d5"
+        }
+      ]
+    },
+    {
+      "name": "github.com/metacubex/chi",
+      "version": "v0.1.1",
+      "notices": [
+        {
+          "file": "go/github.com/metacubex/chi@v0.1.1/LICENSE",
+          "sha256": "a2d51b7515acfaff2f7a88688650f2fc4fd99561383e72bba2305e3db59a1647"
+        }
+      ]
+    },
+    {
+      "name": "github.com/metacubex/connect-ip-go",
+      "version": "v0.0.0-20260727083417-67ccdb0cf771",
+      "notices": [
+        {
+          "file": "go/github.com/metacubex/connect-ip-go@v0.0.0-20260727083417-67ccdb0cf771/LICENSE",
+          "sha256": "8bcbabf56e2d09741d209292f583cc1d0fe3c894040a03b972a656da87beeddf"
+        }
+      ]
+    },
+    {
+      "name": "github.com/metacubex/cpu",
+      "version": "v0.1.2",
+      "notices": [
+        {
+          "file": "go/github.com/metacubex/cpu@v0.1.2/LICENSE",
+          "sha256": "22975ebe413674bc619428a26e53412013dccffa69e2f27100dbd8d946fde287"
+        }
+      ]
+    },
+    {
+      "name": "github.com/metacubex/edwards25519",
+      "version": "v1.2.0",
+      "notices": [
+        {
+          "file": "go/github.com/metacubex/edwards25519@v1.2.0/LICENSE",
+          "sha256": "2d36597f7117c38b006835ae7f537487207d8ec407aa9d9980794b2030cbc067"
+        }
+      ]
+    },
+    {
+      "name": "github.com/metacubex/fswatch",
+      "version": "v0.1.1",
+      "notices": [
+        {
+          "file": "go/github.com/metacubex/fswatch@v0.1.1/LICENSE",
+          "sha256": "2f02b7486bcfa90d115c71a20437f3906b6fd5bef81c5dc0efd341399e89d0fd"
+        }
+      ]
+    },
+    {
+      "name": "github.com/metacubex/gopacket",
+      "version": "v1.1.20-0.20230608035415-7e2f98a3e759",
+      "notices": [
+        {
+          "file": "go/github.com/metacubex/gopacket@v1.1.20-0.20230608035415-7e2f98a3e759/LICENSE",
+          "sha256": "8025b28cd71e0a486b173d4a29a05478c003d197a907f99b61a05e181e90b92d"
+        }
+      ]
+    },
+    {
+      "name": "github.com/metacubex/gvisor",
+      "version": "v0.0.0-20260922041103-e2cbcd6e7400",
+      "notices": [
+        {
+          "file": "go/github.com/metacubex/gvisor@v0.0.0-20260922041103-e2cbcd6e7400/LICENSE",
+          "sha256": "0fbab5c58efbdf6d31e8085214f2dd821659c03d73cff3ed2b08e98826ea1cd9"
+        }
+      ]
+    },
+    {
+      "name": "github.com/metacubex/hkdf",
+      "version": "v0.1.0",
+      "notices": [
+        {
+          "file": "go/github.com/metacubex/hkdf@v0.1.0/LICENSE",
+          "sha256": "22975ebe413674bc619428a26e53412013dccffa69e2f27100dbd8d946fde287"
+        }
+      ]
+    },
+    {
+      "name": "github.com/metacubex/hpke",
+      "version": "v0.1.0",
+      "notices": [
+        {
+          "file": "go/github.com/metacubex/hpke@v0.1.0/LICENSE",
+          "sha256": "22975ebe413674bc619428a26e53412013dccffa69e2f27100dbd8d946fde287"
+        }
+      ]
+    },
+    {
+      "name": "github.com/metacubex/http",
+      "version": "v0.1.8",
+      "notices": [
+        {
+          "file": "go/github.com/metacubex/http@v0.1.8/LICENSE",
+          "sha256": "22975ebe413674bc619428a26e53412013dccffa69e2f27100dbd8d946fde287"
+        }
+      ]
+    },
+    {
+      "name": "github.com/metacubex/jls-quic-go",
+      "version": "v0.0.0-20260727080412-732f2fc9a34d",
+      "notices": [
+        {
+          "file": "go/github.com/metacubex/jls-quic-go@v0.0.0-20260727080412-732f2fc9a34d/LICENSE",
+          "sha256": "77d0b7b53e8abb84cf4dd3f9945a7fdf27044240d2e8023966a721a9a46fe96e"
+        }
+      ]
+    },
+    {
+      "name": "github.com/metacubex/jls-tls",
+      "version": "v0.0.0-20260723084315-67adc0e2f796",
+      "notices": [
+        {
+          "file": "go/github.com/metacubex/jls-tls@v0.0.0-20260723084315-67adc0e2f796/LICENSE",
+          "sha256": "22975ebe413674bc619428a26e53412013dccffa69e2f27100dbd8d946fde287"
+        }
+      ]
+    },
+    {
+      "name": "github.com/metacubex/jsonv2",
+      "version": "v0.0.0-20260721082349-16b4998c8f89",
+      "notices": [
+        {
+          "file": "go/github.com/metacubex/jsonv2@v0.0.0-20260721082349-16b4998c8f89/LICENSE",
+          "sha256": "14a34c4db2d21bf9cf80d028b802cd22fed9bf597a6c2db7ce30ee6ffd04967a"
+        }
+      ]
+    },
+    {
+      "name": "github.com/metacubex/kcp-go",
+      "version": "v0.0.0-20260105040817-550693377604",
+      "notices": [
+        {
+          "file": "go/github.com/metacubex/kcp-go@v0.0.0-20260105040817-550693377604/LICENSE",
+          "sha256": "68eb46479424095361384cbb6b056dd10c0f9bb708796a68bdd830fa7baa6ebb"
+        }
+      ]
+    },
+    {
+      "name": "github.com/metacubex/mhurl",
+      "version": "v0.1.0",
+      "notices": [
+        {
+          "file": "go/github.com/metacubex/mhurl@v0.1.0/LICENSE",
+          "sha256": "22975ebe413674bc619428a26e53412013dccffa69e2f27100dbd8d946fde287"
+        }
+      ]
+    },
+    {
+      "name": "github.com/metacubex/mihomo",
+      "version": "v1.7.0",
+      "replacement": {
+        "name": "./clash",
+        "version": "(devel)"
+      },
+      "notices": [
+        {
+          "file": "go/github.com/metacubex/mihomo@v1.7.0/LICENSE",
+          "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+        }
+      ]
+    },
+    {
+      "name": "github.com/metacubex/mipstack",
+      "version": "v0.0.0-20261019124225-9a80a07eaeb9",
+      "notices": [
+        {
+          "file": "go/github.com/metacubex/mipstack@v0.0.0-20261019124225-9a80a07eaeb9/LICENSE",
+          "sha256": "1f256ecad192880510e84ad60474eab7589218784b9a50bc7ceee34c2b91f1d5"
+        }
+      ]
+    },
+    {
+      "name": "github.com/metacubex/mlkem",
+      "version": "v0.1.0",
+      "notices": [
+        {
+          "file": "go/github.com/metacubex/mlkem@v0.1.0/LICENSE",
+          "sha256": "22975ebe413674bc619428a26e53412013dccffa69e2f27100dbd8d946fde287"
+        }
+      ]
+    },
+    {
+      "name": "github.com/metacubex/nftables",
+      "version": "v0.0.0-20260426003805-208c2c1ba2cb",
+      "notices": [
+        {
+          "file": "go/github.com/metacubex/nftables@v0.0.0-20260426003805-208c2c1ba2cb/LICENSE",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        }
+      ]
+    },
+    {
+      "name": "github.com/metacubex/qpack",
+      "version": "v0.6.0",
+      "notices": [
+        {
+          "file": "go/github.com/metacubex/qpack@v0.6.0/LICENSE.md",
+          "sha256": "1b6a897efd39b20b3cdce8cd306160d115dbded39d855ceeffe21dc11e4d53df"
+        }
+      ]
+    },
+    {
+      "name": "github.com/metacubex/quic-go",
+      "version": "v0.61.1-0.20260727080200-2548683b76f4",
+      "notices": [
+        {
+          "file": "go/github.com/metacubex/quic-go@v0.61.1-0.20260727080200-2548683b76f4/LICENSE",
+          "sha256": "77d0b7b53e8abb84cf4dd3f9945a7fdf27044240d2e8023966a721a9a46fe96e"
+        }
+      ]
+    },
+    {
+      "name": "github.com/metacubex/randv2",
+      "version": "v0.2.0",
+      "notices": [
+        {
+          "file": "go/github.com/metacubex/randv2@v0.2.0/LICENSE",
+          "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+        }
+      ]
+    },
+    {
+      "name": "github.com/metacubex/restls-client-go",
+      "version": "v0.1.9",
+      "notices": [
+        {
+          "file": "go/github.com/metacubex/restls-client-go@v0.1.9/LICENSE",
+          "sha256": "2d36597f7117c38b006835ae7f537487207d8ec407aa9d9980794b2030cbc067"
+        },
+        {
+          "file": "go/github.com/metacubex/restls-client-go@v0.1.9/LICENSE-RESTLS",
+          "sha256": "36ebeeb813a1570a049f991d95dd4c11df773fd657628638a2a8919e15e2f43f"
+        }
+      ]
+    },
+    {
+      "name": "github.com/metacubex/sevenzip",
+      "version": "v1.6.4",
+      "notices": [
+        {
+          "file": "go/github.com/metacubex/sevenzip@v1.6.4/LICENSE",
+          "sha256": "4135898ee98985c6084e6d8304930b010dec1b395083074ae455ae20ca207d9a"
+        }
+      ]
+    },
+    {
+      "name": "github.com/metacubex/sing",
+      "version": "v0.5.9",
+      "notices": [
+        {
+          "file": "go/github.com/metacubex/sing@v0.5.9/LICENSE",
+          "sha256": "2f02b7486bcfa90d115c71a20437f3906b6fd5bef81c5dc0efd341399e89d0fd"
+        }
+      ]
+    },
+    {
+      "name": "github.com/metacubex/sing-mux",
+      "version": "v0.3.12",
+      "notices": [
+        {
+          "file": "go/github.com/metacubex/sing-mux@v0.3.12/LICENSE",
+          "sha256": "2f02b7486bcfa90d115c71a20437f3906b6fd5bef81c5dc0efd341399e89d0fd"
+        }
+      ]
+    },
+    {
+      "name": "github.com/metacubex/sing-quic",
+      "version": "v0.0.0-20260904234848-1c242664697a",
+      "notices": [
+        {
+          "file": "go/github.com/metacubex/sing-quic@v0.0.0-20260904234848-1c242664697a/LICENSE",
+          "sha256": "2f02b7486bcfa90d115c71a20437f3906b6fd5bef81c5dc0efd341399e89d0fd"
+        }
+      ]
+    },
+    {
+      "name": "github.com/metacubex/sing-shadowsocks",
+      "version": "v0.2.13",
+      "notices": [
+        {
+          "file": "go/github.com/metacubex/sing-shadowsocks@v0.2.13/LICENSE",
+          "sha256": "2f02b7486bcfa90d115c71a20437f3906b6fd5bef81c5dc0efd341399e89d0fd"
+        }
+      ]
+    },
+    {
+      "name": "github.com/metacubex/sing-shadowsocks2",
+      "version": "v0.2.8",
+      "notices": [
+        {
+          "file": "go/github.com/metacubex/sing-shadowsocks2@v0.2.8/LICENSE",
+          "sha256": "2f02b7486bcfa90d115c71a20437f3906b6fd5bef81c5dc0efd341399e89d0fd"
+        }
+      ]
+    },
+    {
+      "name": "github.com/metacubex/sing-tun",
+      "version": "v0.4.29",
+      "notices": [
+        {
+          "file": "go/github.com/metacubex/sing-tun@v0.4.29/LICENSE",
+          "sha256": "2f02b7486bcfa90d115c71a20437f3906b6fd5bef81c5dc0efd341399e89d0fd"
+        }
+      ]
+    },
+    {
+      "name": "github.com/metacubex/sing-vmess",
+      "version": "v0.2.5",
+      "notices": [
+        {
+          "file": "go/github.com/metacubex/sing-vmess@v0.2.5/LICENSE",
+          "sha256": "2f02b7486bcfa90d115c71a20437f3906b6fd5bef81c5dc0efd341399e89d0fd"
+        }
+      ]
+    },
+    {
+      "name": "github.com/metacubex/sing-wireguard",
+      "version": "v0.0.0-20261002050126-e5fa1a607406",
+      "notices": [
+        {
+          "file": "go/github.com/metacubex/sing-wireguard@v0.0.0-20261002050126-e5fa1a607406/LICENSE",
+          "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+        }
+      ]
+    },
+    {
+      "name": "github.com/metacubex/smux",
+      "version": "v0.0.0-20260105030934-d0c8756d3141",
+      "notices": [
+        {
+          "file": "go/github.com/metacubex/smux@v0.0.0-20260105030934-d0c8756d3141/LICENSE",
+          "sha256": "4d853d6e64790ccada70727c25334c50529b25ce57048129aaf6f8b0f2208516"
+        }
+      ]
+    },
+    {
+      "name": "github.com/metacubex/ssh",
+      "version": "v0.1.0",
+      "notices": [
+        {
+          "file": "go/github.com/metacubex/ssh@v0.1.0/LICENSE",
+          "sha256": "22975ebe413674bc619428a26e53412013dccffa69e2f27100dbd8d946fde287"
+        }
+      ]
+    },
+    {
+      "name": "github.com/metacubex/tailscale",
+      "version": "v0.0.0-20260821153257-ff0ecd818181",
+      "notices": [
+        {
+          "file": "go/github.com/metacubex/tailscale@v0.0.0-20260821153257-ff0ecd818181/LICENSE",
+          "sha256": "a7ca6186a7963a0a60740f6047760eecd7a0234e8c38bd7e1e0bbcb324bda45b"
+        },
+        {
+          "file": "go/github.com/metacubex/tailscale@v0.0.0-20260821153257-ff0ecd818181/license_test.go",
+          "sha256": "067fbe72abf2ccb27a85519cd99fc2c1d97a88438b0ac5390b550881550a92ba"
+        }
+      ]
+    },
+    {
+      "name": "github.com/metacubex/tailscale-wireguard-go",
+      "version": "v0.0.0-20260725073821-e61ab99cede2",
+      "notices": [
+        {
+          "file": "go/github.com/metacubex/tailscale-wireguard-go@v0.0.0-20260725073821-e61ab99cede2/LICENSE",
+          "sha256": "91276db973f25602d1aa43491f59cbc84cb88e6f151e1d0cc82a755563ce0195"
+        }
+      ]
+    },
+    {
+      "name": "github.com/metacubex/tfo-go",
+      "version": "v0.0.0-20261026151606-08d83ec08c84",
+      "notices": [
+        {
+          "file": "go/github.com/metacubex/tfo-go@v0.0.0-20261026151606-08d83ec08c84/LICENSE",
+          "sha256": "092daaeb0ef37d1e9870febdaa8e2e19f263128bf4351f811bd5181d0f4a1081"
+        }
+      ]
+    },
+    {
+      "name": "github.com/metacubex/tls",
+      "version": "v0.1.9",
+      "notices": [
+        {
+          "file": "go/github.com/metacubex/tls@v0.1.9/LICENSE",
+          "sha256": "22975ebe413674bc619428a26e53412013dccffa69e2f27100dbd8d946fde287"
+        }
+      ]
+    },
+    {
+      "name": "github.com/metacubex/utls",
+      "version": "v1.9.0-alpha.1",
+      "notices": [
+        {
+          "file": "go/github.com/metacubex/utls@v1.9.0-alpha.1/LICENSE",
+          "sha256": "2d36597f7117c38b006835ae7f537487207d8ec407aa9d9980794b2030cbc067"
+        }
+      ]
+    },
+    {
+      "name": "github.com/metacubex/wazero",
+      "version": "v0.0.0-20260628025728-9ae6bdcf2a7d",
+      "notices": [
+        {
+          "file": "go/github.com/metacubex/wazero@v0.0.0-20260628025728-9ae6bdcf2a7d/LICENSE",
+          "sha256": "c46f033d017a5af71a1de0105ec56c41bd47f81a0bbdf779fffe316336dc7c1f"
+        },
+        {
+          "file": "go/github.com/metacubex/wazero@v0.0.0-20260628025728-9ae6bdcf2a7d/NOTICE",
+          "sha256": "e6f0c5c151a3ff1eba8f5930a31ec084ca6d7adda43c8675ab81f7d36af50b4f"
+        }
+      ]
+    },
+    {
+      "name": "github.com/metacubex/wireguard-go",
+      "version": "v0.0.0-20250820062549-a6cecdd7f57f",
+      "notices": [
+        {
+          "file": "go/github.com/metacubex/wireguard-go@v0.0.0-20250820062549-a6cecdd7f57f/LICENSE",
+          "sha256": "91276db973f25602d1aa43491f59cbc84cb88e6f151e1d0cc82a755563ce0195"
+        }
+      ]
+    },
+    {
+      "name": "github.com/metacubex/yamux",
+      "version": "v0.0.0-20250918083631-dd5f17c0be49",
+      "notices": [
+        {
+          "file": "go/github.com/metacubex/yamux@v0.0.0-20250918083631-dd5f17c0be49/LICENSE",
+          "sha256": "812e9d96e900a093ae4d1d3f22c5f82f568a0a0461c3007a99d00573d41c5461"
+        },
+        {
+          "file": "go/github.com/metacubex/yamux@v0.0.0-20250918083631-dd5f17c0be49/LICENSE-BSD",
+          "sha256": "2d36597f7117c38b006835ae7f537487207d8ec407aa9d9980794b2030cbc067"
+        }
+      ]
+    },
+    {
+      "name": "github.com/metacubex/zerotier-go",
+      "version": "v0.0.0-20260813124750-13fa6f45da5f",
+      "notices": [
+        {
+          "file": "go/github.com/metacubex/zerotier-go@v0.0.0-20260813124750-13fa6f45da5f/LICENSE",
+          "sha256": "1f256ecad192880510e84ad60474eab7589218784b9a50bc7ceee34c2b91f1d5"
+        },
+        {
+          "file": "go/github.com/metacubex/zerotier-go@v0.0.0-20260813124750-13fa6f45da5f/NOTICE",
+          "sha256": "1f4da8e3ff59959ca6900c91fcbb2ed6da29e04bd5dc1e7cc8255fab42312282"
+        }
+      ]
+    },
+    {
+      "name": "github.com/miekg/dns",
+      "version": "v1.1.63",
+      "notices": [
+        {
+          "file": "go/github.com/miekg/dns@v1.1.63/COPYRIGHT",
+          "sha256": "66550c0ad5ca7ec1e08683e5f872cc45c741f311eee3b8ee484206ecbf9c740d"
+        },
+        {
+          "file": "go/github.com/miekg/dns@v1.1.63/LICENSE",
+          "sha256": "f200ff9bad73385db2ed81e23ee2c1fe069eb5776e17fae4ee85ad0a9e1361a5"
+        }
+      ]
+    },
+    {
+      "name": "github.com/mroth/weightedrand/v2",
+      "version": "v2.1.0",
+      "notices": [
+        {
+          "file": "go/github.com/mroth/weightedrand/v2@v2.1.0/LICENSE.txt",
+          "sha256": "16003c0ec31eb7da4647e3df18c0966a85f9a7ed8d9069197e221397ef5327b5"
+        }
+      ]
+    },
+    {
+      "name": "github.com/oasisprotocol/deoxysii",
+      "version": "v0.0.0-20220228165953-2091330c22b7",
+      "notices": [
+        {
+          "file": "go/github.com/oasisprotocol/deoxysii@v0.0.0-20220228165953-2091330c22b7/LICENSE",
+          "sha256": "ecb518b94c3343060994b1fb30ac4372c27e955936f600d163df25f54e2a691d"
+        }
+      ]
+    },
+    {
+      "name": "github.com/openacid/low",
+      "version": "v0.1.21",
+      "notices": [
+        {
+          "file": "go/github.com/openacid/low@v0.1.21/LICENSE",
+          "sha256": "ccf4f457510783b37a52783b40d1f8d611dfc8ae3b836b0eceede07811e47b5c"
+        }
+      ]
+    },
+    {
+      "name": "github.com/oschwald/maxminddb-golang",
+      "version": "v1.12.0",
+      "notices": [
+        {
+          "file": "go/github.com/oschwald/maxminddb-golang@v1.12.0/LICENSE",
+          "sha256": "cb89cb8d744d4890187eb3e98fa36f644adf2e56866faba0af891f55493ac522"
+        }
+      ]
+    },
+    {
+      "name": "github.com/pierrec/lz4/v4",
+      "version": "v4.1.27",
+      "notices": [
+        {
+          "file": "go/github.com/pierrec/lz4/v4@v4.1.27/LICENSE",
+          "sha256": "6a358d2540ca14048f02d366f23787c0a480157e58f058113f0e27168dd4e447"
+        }
+      ]
+    },
+    {
+      "name": "github.com/pires/go-proxyproto",
+      "version": "v0.8.0",
+      "notices": [
+        {
+          "file": "go/github.com/pires/go-proxyproto@v0.8.0/LICENSE",
+          "sha256": "666f1951be1d543e744818d232bb311a4a310fd1d344288642c796fca39af3c7"
+        }
+      ]
+    },
+    {
+      "name": "github.com/rasky/go-lzo",
+      "version": "v0.0.0-20200203143853-96a758eda86e",
+      "notices": [
+        {
+          "file": "go/github.com/rasky/go-lzo@v0.0.0-20200203143853-96a758eda86e/LICENSE.gpl",
+          "sha256": "8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643"
+        }
+      ]
+    },
+    {
+      "name": "github.com/sagernet/netlink",
+      "version": "v0.0.0-20240612041022-b9a21c07ac6a",
+      "notices": [
+        {
+          "file": "go/github.com/sagernet/netlink@v0.0.0-20240612041022-b9a21c07ac6a/LICENSE",
+          "sha256": "04cf148229e562c643203d1ee8c43aae2022e5130e95ceb8ba8357a27c1a9abe"
+        }
+      ]
+    },
+    {
+      "name": "github.com/samber/lo",
+      "version": "v1.53.0",
+      "notices": [
+        {
+          "file": "go/github.com/samber/lo@v1.53.0/LICENSE",
+          "sha256": "adb3ac2e3e382989de6befdd489f4714785af8aca47c01193a9892e8b26b3860"
+        }
+      ]
+    },
+    {
+      "name": "github.com/sina-ghaderi/poly1305",
+      "version": "v0.0.0-20220724002748-c5926b03988b",
+      "notices": [
+        {
+          "file": "go/github.com/sina-ghaderi/poly1305@v0.0.0-20220724002748-c5926b03988b/LICENSE",
+          "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+        }
+      ]
+    },
+    {
+      "name": "github.com/sina-ghaderi/rabaead",
+      "version": "v0.0.0-20220730151906-ab6e06b96e8c",
+      "notices": [
+        {
+          "file": "go/github.com/sina-ghaderi/rabaead@v0.0.0-20220730151906-ab6e06b96e8c/LICENSE",
+          "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+        }
+      ]
+    },
+    {
+      "name": "github.com/sina-ghaderi/rabbitio",
+      "version": "v0.0.0-20220730151941-9ce26f4f872e",
+      "notices": [
+        {
+          "file": "go/github.com/sina-ghaderi/rabbitio@v0.0.0-20220730151941-9ce26f4f872e/LICENSE",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+        }
+      ]
+    },
+    {
+      "name": "github.com/sirupsen/logrus",
+      "version": "v1.9.4",
+      "notices": [
+        {
+          "file": "go/github.com/sirupsen/logrus@v1.9.4/LICENSE",
+          "sha256": "51a0c9ec7f8b7634181b8d4c03e5b5d204ac21d6e72f46c313973424664b2e6b"
+        }
+      ]
+    },
+    {
+      "name": "github.com/stangelandcl/ppmd",
+      "version": "v0.1.1",
+      "notices": [
+        {
+          "file": "go/github.com/stangelandcl/ppmd@v0.1.1/LICENSE",
+          "sha256": "9bdaf6c691adeb560c86a43c26b9dd4f8a52c8d9965229e356e545e5894c3ab1"
+        }
+      ]
+    },
+    {
+      "name": "github.com/tailscale/peercred",
+      "version": "v0.0.0-20250107143737-35a0c7bd7edc",
+      "notices": [
+        {
+          "file": "go/github.com/tailscale/peercred@v0.0.0-20250107143737-35a0c7bd7edc/LICENSE",
+          "sha256": "8e0db394107481655ef6a46baace86aaead5fc9b4c5ce83b9fa16037e891d03c"
+        }
+      ]
+    },
+    {
+      "name": "github.com/u-root/uio",
+      "version": "v0.0.0-20230220225925-ffce2a382923",
+      "notices": [
+        {
+          "file": "go/github.com/u-root/uio@v0.0.0-20230220225925-ffce2a382923/LICENSE",
+          "sha256": "babfb29ac285c50579ef027c197805f288be53a2fdea58adbf8f69a5e296d3ef"
+        }
+      ]
+    },
+    {
+      "name": "github.com/ulikunitz/xz",
+      "version": "v0.5.15",
+      "notices": [
+        {
+          "file": "go/github.com/ulikunitz/xz@v0.5.15/LICENSE",
+          "sha256": "701cbcc144a7c865b072f27547e66ddbf17ac44a3bd21f71149ace02518f107c"
+        }
+      ]
+    },
+    {
+      "name": "github.com/vishvananda/netns",
+      "version": "v0.0.5",
+      "notices": [
+        {
+          "file": "go/github.com/vishvananda/netns@v0.0.5/LICENSE",
+          "sha256": "04cf148229e562c643203d1ee8c43aae2022e5130e95ceb8ba8357a27c1a9abe"
+        }
+      ]
+    },
+    {
+      "name": "github.com/vmihailenco/msgpack/v5",
+      "version": "v5.4.1",
+      "notices": [
+        {
+          "file": "go/github.com/vmihailenco/msgpack/v5@v5.4.1/LICENSE",
+          "sha256": "1530185dd39cdde7cb2f786a7a5fcf8bc34368b6ae73c15e72bafe88fd80b9a2"
+        }
+      ]
+    },
+    {
+      "name": "github.com/vmihailenco/tagparser/v2",
+      "version": "v2.0.0",
+      "notices": [
+        {
+          "file": "go/github.com/vmihailenco/tagparser/v2@v2.0.0/LICENSE",
+          "sha256": "0f02aac22084ef463aa5f42f566feeec6aa4c99653519744a8c25cb079da5b5d"
+        }
+      ]
+    },
+    {
+      "name": "github.com/x448/float16",
+      "version": "v0.8.4",
+      "notices": [
+        {
+          "file": "go/github.com/x448/float16@v0.8.4/LICENSE",
+          "sha256": "a555f1194fdac34da70fb416968f7e2217b02352c26c1eac2fa45fcb4290ae8d"
+        }
+      ]
+    },
+    {
+      "name": "github.com/yosida95/uritemplate/v3",
+      "version": "v3.0.2",
+      "notices": [
+        {
+          "file": "go/github.com/yosida95/uritemplate/v3@v3.0.2/LICENSE",
+          "sha256": "0761aadfb1921103752869ee942d4a71bdd54494697684d4b13dc17ad9781191"
+        }
+      ]
+    },
+    {
+      "name": "gitlab.com/go-extension/aes-ccm",
+      "version": "v0.0.0-20230221065045-e58665ef23c7",
+      "notices": [
+        {
+          "file": "go/gitlab.com/go-extension/aes-ccm@v0.0.0-20230221065045-e58665ef23c7/LICENSE",
+          "sha256": "08b3d75b37035234019f060d0893078ae06c38e7dfb087f1803503a50dff41cd"
+        }
+      ]
+    },
+    {
+      "name": "gitlab.com/yawning/bsaes.git",
+      "version": "v0.0.0-20190805113838-0a714cd429ec",
+      "notices": [
+        {
+          "file": "go/gitlab.com/yawning/bsaes.git@v0.0.0-20190805113838-0a714cd429ec/LICENSE.txt",
+          "sha256": "a3d26ec9a42ce5d09c004cc3e5c433a0c9c7283cd778ac6f7a359457fbce6e34"
+        }
+      ]
+    },
+    {
+      "name": "go.yaml.in/yaml/v3",
+      "version": "v3.0.5",
+      "notices": [
+        {
+          "file": "go/go.yaml.in/yaml/v3@v3.0.5/LICENSE",
+          "sha256": "d18f6323b71b0b768bb5e9616e36da390fbd39369a81807cca352de4e4e6aa0b"
+        },
+        {
+          "file": "go/go.yaml.in/yaml/v3@v3.0.5/NOTICE",
+          "sha256": "f6c2dd3a67b576eafb89b80200b8b1627230bf3821a0c14cb99a22ac19107d00"
+        }
+      ]
+    },
+    {
+      "name": "go4.org/mem",
+      "version": "v0.0.0-20240501181205-ae6ca9944745",
+      "notices": [
+        {
+          "file": "go/go4.org/mem@v0.0.0-20240501181205-ae6ca9944745/LICENSE",
+          "sha256": "c6596eb7be8581c18be736c846fb9173b69eccf6ef94c5135893ec56bd92ba08"
+        }
+      ]
+    },
+    {
+      "name": "go4.org/netipx",
+      "version": "v0.0.0-20260823151212-3075585bcbeb",
+      "notices": [
+        {
+          "file": "go/go4.org/netipx@v0.0.0-20260823151212-3075585bcbeb/LICENSE",
+          "sha256": "1bfc4f32f4ec8ca8fce54bd2d97784f003786753a69a78ca74ffae1574037fb9"
+        }
+      ]
+    },
+    {
+      "name": "golang.org/x/crypto",
+      "version": "v0.58.1-0.20261009181718-2f1f834330b2",
+      "notices": [
+        {
+          "file": "go/golang.org/x/crypto@v0.58.1-0.20261009181718-2f1f834330b2/LICENSE",
+          "sha256": "911f8f5782931320f5b8d1160a76365b83aea6447ee6c04fa6d5591467db9dad"
+        }
+      ]
+    },
+    {
+      "name": "golang.org/x/exp",
+      "version": "v0.0.0-20240904232852-e7e105dedf7e",
+      "notices": [
+        {
+          "file": "go/golang.org/x/exp@v0.0.0-20240904232852-e7e105dedf7e/LICENSE",
+          "sha256": "911f8f5782931320f5b8d1160a76365b83aea6447ee6c04fa6d5591467db9dad"
+        }
+      ]
+    },
+    {
+      "name": "golang.org/x/net",
+      "version": "v0.62.0",
+      "notices": [
+        {
+          "file": "go/golang.org/x/net@v0.62.0/LICENSE",
+          "sha256": "911f8f5782931320f5b8d1160a76365b83aea6447ee6c04fa6d5591467db9dad"
+        }
+      ]
+    },
+    {
+      "name": "golang.org/x/sync",
+      "version": "v0.24.0",
+      "notices": [
+        {
+          "file": "go/golang.org/x/sync@v0.24.0/LICENSE",
+          "sha256": "911f8f5782931320f5b8d1160a76365b83aea6447ee6c04fa6d5591467db9dad"
+        }
+      ]
+    },
+    {
+      "name": "golang.org/x/sys",
+      "version": "v0.49.0",
+      "notices": [
+        {
+          "file": "go/golang.org/x/sys@v0.49.0/LICENSE",
+          "sha256": "911f8f5782931320f5b8d1160a76365b83aea6447ee6c04fa6d5591467db9dad"
+        }
+      ]
+    },
+    {
+      "name": "golang.org/x/term",
+      "version": "v0.47.0",
+      "notices": [
+        {
+          "file": "go/golang.org/x/term@v0.47.0/LICENSE",
+          "sha256": "911f8f5782931320f5b8d1160a76365b83aea6447ee6c04fa6d5591467db9dad"
+        }
+      ]
+    },
+    {
+      "name": "golang.org/x/text",
+      "version": "v0.43.0",
+      "notices": [
+        {
+          "file": "go/golang.org/x/text@v0.43.0/LICENSE",
+          "sha256": "911f8f5782931320f5b8d1160a76365b83aea6447ee6c04fa6d5591467db9dad"
+        }
+      ]
+    },
+    {
+      "name": "golang.org/x/time",
+      "version": "v0.10.0",
+      "notices": [
+        {
+          "file": "go/golang.org/x/time@v0.10.0/LICENSE",
+          "sha256": "911f8f5782931320f5b8d1160a76365b83aea6447ee6c04fa6d5591467db9dad"
+        }
+      ]
+    },
+    {
+      "name": "google.golang.org/protobuf",
+      "version": "v1.34.2",
+      "replacement": {
+        "name": "github.com/metacubex/protobuf-go",
+        "version": "v0.0.0-20260306035419-7ceee0674686"
+      },
+      "notices": [
+        {
+          "file": "go/google.golang.org/protobuf@v1.34.2/LICENSE",
+          "sha256": "4835612df0098ca95f8e7d9e3bffcb02358d435dbb38057c844c99d7f725eb20"
+        }
+      ]
+    }
+  ]
+}

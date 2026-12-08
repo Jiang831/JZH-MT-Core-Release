@@ -1,0 +1,83 @@
+{
+  "installer_sha256": "bf17e80cf5a542504a39541e2cf7459ebe89b8e7c99b8bd84b9ea99050052854",
+  "inner_installer_sha256": "578410e07653fec7a16444bcd47199326cae210c56c04c726837873e1e2c158b",
+  "files": {
+    "outer": {
+      "$PLUGINSDIR/modern-wizard.bmp": "3ad2dc318056d0a2024af1804ea741146cfc18cc404649a44610cbf8b2056cf2",
+      "$PLUGINSDIR/nsDialogs.dll": "9c76f4d53ceee2a471c936e0899688405e1009ce962d140e9acb49ed68d114cb",
+      "$PLUGINSDIR/System.dll": "afe032f942e2ed0bf7494ec08ba813f5739fb522c640bde81d30ecaf9f894432",
+      "$PLUGINSDIR/nsis_tauri_utils.dll": "5ba143b5db4a87d32d6e7802e033330aae56cbceabe0d1e3ba41948385ad4709",
+      "$PLUGINSDIR/nsExec.dll": "1dee37f6abb2dec9e767bd022d29386b6b295bbd55bf316d2649b8d298f89e9d",
+      "installer-lock.json": "89ba64ad1c236222130aa9eef6e59c05f2480f6b5d2bbb5fc1c54022c4098b42",
+      "$PLUGINSDIR/installer-lock.json": "89ba64ad1c236222130aa9eef6e59c05f2480f6b5d2bbb5fc1c54022c4098b42",
+      "$PLUGINSDIR/upgrade-preflight.ps1": "16541cc159de82c757c098be499e1a1a30626fc6b720f432bb33722ee388b173",
+      "install-core.ps1": "f6b48e6a05bda018bd9e4ea52e9f2c2bfb3529fceafda7cb28e52b7cbb144a93",
+      "$PLUGINSDIR/install-core.ps1": "f6b48e6a05bda018bd9e4ea52e9f2c2bfb3529fceafda7cb28e52b7cbb144a93",
+      "jzh-mihomo.exe": "de3c4eb1a6e02226a326a782265d10900ec8d10d9ffe51f160fce45b70cf3570",
+      "$PLUGINSDIR/jzh-mihomo.exe": "de3c4eb1a6e02226a326a782265d10900ec8d10d9ffe51f160fce45b70cf3570",
+      "$PLUGINSDIR/clash-verge-official.exe": "578410e07653fec7a16444bcd47199326cae210c56c04c726837873e1e2c158b",
+      "$PLUGINSDIR/upstream-rollback.exe": "e4da40e40d052e83f45dbbdc72ec1614535950db363b60b2edb8fb9ed9df03ec",
+      "$PLUGINSDIR/clash-verge-patched.exe": "0519abedf9de97a46531ec17952dfd51c6d236df59547787012e38aea08bbc8b",
+      "LICENSE": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+      "Sources.txt": "d897ed3c87c907ab4dcf90d575ecfee8ee916cb68f04ab8b7dd80ee7048c1d41",
+      "Test-InstalledCore.ps1": "386290e2a1a5d1ecee839af2b78cea798074f7564261ad790066cc65dbec8c12",
+      "JZH-Launcher.exe": "1bf623a4c42d436eb4b16fece4341ac6ba11948b6e685c2962d93591957016e8",
+      "Set-GuardedLogon.ps1": "40ce5c792392dbd297228bead7ed41e229cf6816d8dfa7ace5565d50aba994f2",
+      "Restore-Upstream.exe": "bd684e91a27c2b272b83bb92c99600c83175928c6cec31226e7c17c05597137a"
+    },
+    "inner": {
+      "$PLUGINSDIR/System.dll": "afe032f942e2ed0bf7494ec08ba813f5739fb522c640bde81d30ecaf9f894432",
+      "$PLUGINSDIR/modern-wizard.bmp": "3ad2dc318056d0a2024af1804ea741146cfc18cc404649a44610cbf8b2056cf2",
+      "$PLUGINSDIR/nsDialogs.dll": "9c76f4d53ceee2a471c936e0899688405e1009ce962d140e9acb49ed68d114cb",
+      "$PLUGINSDIR/nsis_tauri_utils.dll": "5ba143b5db4a87d32d6e7802e033330aae56cbceabe0d1e3ba41948385ad4709",
+      "$PLUGINSDIR/StartMenu.dll": "39870682e7d1c026cd2b33ca25591db28250dde17de7eb1feec404222d534ffc",
+      "$PLUGINSDIR/LangDLL.dll": "3c8b2629048c118e4fcf80188cbcdaad3a668270e49fd95d2809feccc98fe220",
+      "$PLUGINSDIR/SimpleSC.dll": "1620cdf739f459d1d83411f93648f29dcf947a910cc761e85ac79a69639d127d",
+      "$PLUGINSDIR/NSISdl.dll": "d3e61c4df837625ac0503cea5b6765a04d37fc35399899a5503b53a3108bfbf6",
+      "$TEMP/MicrosoftEdgeWebview2Setup.exe": "10fd2720374297d03886c70bb3ef26dcdf985d55b30ef885da05233037fa0375",
+      "$PLUGINSDIR/nsExec.dll": "1dee37f6abb2dec9e767bd022d29386b6b295bbd55bf316d2649b8d298f89e9d",
+      "clash-verge.exe": "0519abedf9de97a46531ec17952dfd51c6d236df59547787012e38aea08bbc8b",
+      "resources/ASN.mmdb": "81565a450281c949fc83745f5ec9cfea70b035163b1152b055645884765d153d",
+      "resources/Country.mmdb": "83d74f5ddede7aa8a842e4025318f5428e06db969593a9210b92c80b17c09c1d",
+      "resources/DB-IP-CC-BY-4.0.txt": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "resources/DB-IP-COPYRIGHT.txt": "5c7accf86e8404f785225369fab7a37a2840cb72ff173413d9f2fe43d54c8679",
+      "resources/V2FLY-LICENSE.txt": "b9d84a22870d3f21c91a4c6e410c9cc51d00902f5233ad0c84011479244bf7d2",
+      "resources/clash-verge-service-install.exe": "65e2a45e6a82ab29e9e151d256586f650011c6f087ea54b49ffa7352e8ba3612",
+      "resources/clash-verge-service-uninstall.exe": "b1215d7c1a66bbc917c89d9caf6ff4a1458f4bbf6b4d477ce53767163c708b3b",
+      "resources/clash-verge-service.exe": "03c8c5360a58ab35c2788379b56b0f54abb60333b272cc331970f3e5a170a001",
+      "resources/geoip.dat": "da52ccc180f6ae2e76bf66ad1de4492b3bb449c15af2363c53bf13bbc348a762",
+      "resources/geosite.dat": "8ea326363e981660d6cf90ea0d5554f1ed9f8fcfdbb3abee1085a8eaa910dc99",
+      "verge-mihomo-alpha.exe": "e4da40e40d052e83f45dbbdc72ec1614535950db363b60b2edb8fb9ed9df03ec",
+      "verge-mihomo.exe": "e4da40e40d052e83f45dbbdc72ec1614535950db363b60b2edb8fb9ed9df03ec",
+      "uninstall.exe": "f295f991d8a3c0b2c13fae9b5a6879610afe7285f68d9102a7d037885067fd2d"
+    }
+  },
+  "changed_from_r11": {
+    "outer": [
+      "$PLUGINSDIR/clash-verge-official.exe",
+      "$PLUGINSDIR/clash-verge-patched.exe",
+      "$PLUGINSDIR/install-core.ps1",
+      "$PLUGINSDIR/installer-lock.json",
+      "$PLUGINSDIR/upstream-rollback.exe",
+      "Restore-Upstream.exe",
+      "Sources.txt",
+      "Test-InstalledCore.ps1",
+      "install-core.ps1",
+      "installer-lock.json"
+    ],
+    "inner": [
+      "clash-verge.exe",
+      "resources/DB-IP-COPYRIGHT.txt",
+      "resources/V2FLY-LICENSE.txt",
+      "resources/clash-verge-service-install.exe",
+      "resources/clash-verge-service-uninstall.exe",
+      "resources/clash-verge-service.exe",
+      "resources/geoip.dat",
+      "resources/geosite.dat",
+      "uninstall.exe",
+      "verge-mihomo-alpha.exe",
+      "verge-mihomo.exe"
+    ]
+  },
+  "service_target_packages": 125
+}

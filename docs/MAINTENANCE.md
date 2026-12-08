@@ -14,15 +14,15 @@
 | 官方 Tailscale 安全参照 | 先判断公告是否影响内嵌 fork，再选上游更新或必要回补。 |
 | 新平台或架构 | 先生成对应安装交付物和验收证据，再将该产物加入统一发行清单。Linux 暂缓。 |
 
-未受影响的产物可以沿用已验收的字节和 SHA-256。客户端与核心的构建配方见[当前版本资料](releases/v1.0.0/README.md)。工作区内的统一构建入口仍负责补丁、缓存及原生上游替代门禁。
+未受影响的产物可以沿用已验收的字节和 SHA-256。客户端与核心的构建配方见[当前版本资料](releases/v1.0.1/README.md)。工作区内的统一构建入口仍负责补丁、缓存及原生上游替代门禁。
 
 ## 生成下一版草稿
 
 1. 用新的版本目录记录批准的产物及支持资料，更新发行清单和 `SHA256SUMS.txt`。写入产物的版本、Build ID、SHA-256 和实际验收证据。用与该目录对应的新标签标记经审核的源码提交。
-2. 把清单中的完整程序放入同一个上传目录。以下命令以 `release-intake` 和 `v1.0.1` 为例，核对每个文件、标签内资料和远端提交，并创建只包含这些程序的 GitHub 草稿。
+2. 把清单中的完整程序放入同一个上传目录。以下命令以 `release-intake` 和 `v1.0.2` 为例，核对每个文件、标签内资料和远端提交，并创建只包含这些程序的 GitHub 草稿。
 
 ```powershell
-python scripts/verify-release-intake.py release-intake v1.0.1 Jiang831/JZH-MT-Core-Release --records docs/releases/v1.0.1 --grouped --create-draft
+python scripts/verify-release-intake.py release-intake v1.0.2 Jiang831/JZH-MT-Core-Release --records docs/releases/v1.0.2 --grouped --create-draft
 ```
 
 仅做本地预检时省略 `--create-draft`。生成草稿后复核 GitHub 上的文件摘要，确认发行后，用匿名下载验证最终文件。每个已公开版本的标签及附件都固定。

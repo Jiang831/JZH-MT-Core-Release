@@ -1,0 +1,222 @@
+{
+  "status": "DISTRIBUTION_REVIEW_PASS",
+  "installer_sha256": "bf17e80cf5a542504a39541e2cf7459ebe89b8e7c99b8bd84b9ea99050052854",
+  "source_inputs_sha256": "9cfa357d0ef3cb39f822242c2c6091936e1306aa001f503739f86e2785331309",
+  "product_version": "2.5.10.13",
+  "inherited_runtime": {
+    "status": "SHARED_CORE_EVIDENCE_ONLY",
+    "tested_installer_sha256": "23d648e91a03923487cebc0dc09209725508eb759cc8d0b76d757852d2f1e618",
+    "receipt_sha256": "f18e3b382e3aa0cfe0d46de4855ac5e668052be9f7f7d113d59cda594a0bca32",
+    "scope": "The custom Go core is unchanged. The replacement Windows GUI and service need their own runtime receipt."
+  },
+  "checks": {
+    "license_review": "PASS",
+    "product_sbom_review": "PASS",
+    "product_vulnerability_review": "PASS",
+    "sensitive_content_review": "PASS"
+  },
+  "go_binary_scan": {
+    "rollback": {
+      "db_last_modified": "2026-12-04T21:12:45Z",
+      "findings": 0
+    },
+    "custom": {
+      "go_version": null,
+      "db_last_modified": "2026-12-04T21:12:45Z",
+      "findings": []
+    }
+  },
+  "gui_and_service_security_scope": {
+    "status": "PASS",
+    "component_locks": {
+      "desktop": "95e5308bca0d93402f54005276c5d05e86e9b4836050d196f873003c0679da8f",
+      "service": "3bd81f9096de96dd8c8f0a9a483646e74df0a8be18c96c4e55b593e04cd1038a"
+    },
+    "desktop_build_origin": "47826940895",
+    "service_build_origin": "47828216885",
+    "osv_report_sha256": "14535f601bca7630027059477336b004d84e7127332982abc2145884cd8cf170",
+    "selected_windows_normal_dependencies": {
+      "desktop": 592,
+      "service": 125
+    },
+    "active_vulnerabilities": [],
+    "findings": [
+      {
+        "component": "desktop",
+        "package": "chrono",
+        "version": "0.4.45",
+        "advisory": "RUSTSEC-2026-0543",
+        "selected": true,
+        "maintenance_notice": true
+      },
+      {
+        "component": "desktop",
+        "package": "glib",
+        "version": "0.18.5",
+        "advisory": "RUSTSEC-2024-0429",
+        "selected": false,
+        "maintenance_notice": false
+      },
+      {
+        "component": "desktop",
+        "package": "glib",
+        "version": "0.18.5",
+        "advisory": "GHSA-wrw7-89jp-8q8g",
+        "selected": false,
+        "maintenance_notice": false
+      },
+      {
+        "component": "desktop",
+        "package": "humantime",
+        "version": "2.4.0",
+        "advisory": "RUSTSEC-2026-0542",
+        "selected": false,
+        "maintenance_notice": false
+      },
+      {
+        "component": "desktop",
+        "package": "paste",
+        "version": "1.0.15",
+        "advisory": "RUSTSEC-2024-0436",
+        "selected": true,
+        "maintenance_notice": true
+      },
+      {
+        "component": "desktop",
+        "package": "proc-macro-error",
+        "version": "1.0.4",
+        "advisory": "RUSTSEC-2024-0370",
+        "selected": false,
+        "maintenance_notice": false
+      },
+      {
+        "component": "desktop",
+        "package": "quinn-proto",
+        "version": "0.11.16",
+        "advisory": "RUSTSEC-2026-0338",
+        "selected": false,
+        "maintenance_notice": false
+      },
+      {
+        "component": "desktop",
+        "package": "quinn-proto",
+        "version": "0.11.16",
+        "advisory": "RUSTSEC-2026-0339",
+        "selected": false,
+        "maintenance_notice": false
+      },
+      {
+        "component": "desktop",
+        "package": "quinn-proto",
+        "version": "0.11.16",
+        "advisory": "RUSTSEC-2026-0340",
+        "selected": false,
+        "maintenance_notice": false
+      },
+      {
+        "component": "desktop",
+        "package": "quinn-proto",
+        "version": "0.11.16",
+        "advisory": "RUSTSEC-2026-0341",
+        "selected": false,
+        "maintenance_notice": false
+      },
+      {
+        "component": "desktop",
+        "package": "quinn-proto",
+        "version": "0.11.16",
+        "advisory": "RUSTSEC-2026-0342",
+        "selected": false,
+        "maintenance_notice": false
+      },
+      {
+        "component": "desktop",
+        "package": "quinn-proto",
+        "version": "0.11.16",
+        "advisory": "RUSTSEC-2026-0523",
+        "selected": false,
+        "maintenance_notice": false
+      },
+      {
+        "component": "desktop",
+        "package": "quinn-proto",
+        "version": "0.11.16",
+        "advisory": "RUSTSEC-2026-0524",
+        "selected": false,
+        "maintenance_notice": false
+      },
+      {
+        "component": "desktop",
+        "package": "quinn-udp",
+        "version": "0.5.15",
+        "advisory": "RUSTSEC-2026-0538",
+        "selected": false,
+        "maintenance_notice": false
+      },
+      {
+        "component": "desktop",
+        "package": "rustix",
+        "version": "1.1.4",
+        "advisory": "RUSTSEC-2026-0486",
+        "selected": false,
+        "maintenance_notice": false
+      },
+      {
+        "component": "desktop",
+        "package": "unsafe-libyaml",
+        "version": "0.2.11",
+        "advisory": "RUSTSEC-2024-0449",
+        "selected": true,
+        "maintenance_notice": true
+      },
+      {
+        "component": "desktop",
+        "package": "zbus_names",
+        "version": "4.3.4",
+        "advisory": "RUSTSEC-2026-0371",
+        "selected": false,
+        "maintenance_notice": false
+      },
+      {
+        "component": "desktop",
+        "package": "zvariant",
+        "version": "5.15.0",
+        "advisory": "RUSTSEC-2026-0370",
+        "selected": false,
+        "maintenance_notice": false
+      },
+      {
+        "component": "desktop",
+        "package": "zvariant_derive",
+        "version": "5.15.0",
+        "advisory": "RUSTSEC-2026-0372",
+        "selected": false,
+        "maintenance_notice": false
+      }
+    ],
+    "updated_license_notices": "PASS",
+    "new_license_records": 26,
+    "updated_license_notices_sha256": "c4e2c8582dc8df98d96f1f0dd56f9a58335fdda635b8c7b879c3690aa8568ec7"
+  },
+  "sbom": {
+    "files": 45,
+    "service_target_libraries": 125,
+    "service_scope": "Rebuilt executable digests and normal Windows Cargo dependencies."
+  },
+  "secret_scan": {
+    "reported": 97,
+    "reviewed_upstream_fixtures": 97,
+    "unresolved": 0
+  },
+  "release": "RELEASE_BLOCKED",
+  "lifecycle": "PENDING_VM_RECEIPT",
+  "records": {
+    "LICENSE": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+    "THIRD-PARTY-NOTICES.md": "55ee8c8f19fcfec84cf87f6aba49867943e9d9a9d22ca6fe183bde5dbda507e9",
+    "RELEASE-NOTES.md": "fc512f2cf58ba061850b685854a1332a3084d390fce7e36c2ef75547d35b67a1",
+    "distribution-provenance.json": "d3e33c7d3531f2ee07847f7ce0c26e84c5978aed92197ac28e837cb2a7b4f5e5",
+    "windows-amd64-sbom.cdx.json": "4622284327f3635e0ac33e66243b63c9c8a894910ba1ceb88b436e87eaf2ae78",
+    "payload-inventory.json": "abdafb7c550845465803fb9e64498ab952e2df9340649b4eaabb473d3f794a77",
+    "updated-license-notices.zip": "c4e2c8582dc8df98d96f1f0dd56f9a58335fdda635b8c7b879c3690aa8568ec7"
+  }
+}

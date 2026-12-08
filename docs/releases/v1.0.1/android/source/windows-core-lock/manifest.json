@@ -1,0 +1,45 @@
+{
+  "build": "PLATFORM_BUILD_PASS",
+  "release_gate": "BLOCKED",
+  "build_identity": "b5f213789eb19c54b244f97fa697cf7bf27155ec2154f0eb95c13927df076b76",
+  "core_version": "v1.19.34-JZH-MT.1",
+  "windows": {
+    "artifact": "JZH-MT-Core-v1.19.34-JZH-MT.1-windows-amd64.exe",
+    "sha256": "de3c4eb1a6e02226a326a782265d10900ec8d10d9ffe51f160fce45b70cf3570"
+  },
+  "previous_candidate_sha256": [
+    "fa2530b73a788e951661fdc9c832585af51412f485a4e054979d0754209d2727"
+  ],
+  "source_inputs": {
+    "candidate-source-inputs.zip": "69d31683345605451b20bfad2a5a4d6a5ea7aca5773efca3e85f8d47b6771fa2",
+    "mihomo-pinned-source.zip": "6a0a15d141ef6d406a39d7fb82935c90f39477fec3e0736649918ef6f293cf31",
+    "candidate.mod": "199473b110c46e99993e63df7d2308e586e538fa867c8208984ea7620679935f",
+    "candidate.sum": "fd58accaf24ca9d0742b0cc50961908bfc058486f458417f353379d0abd03498",
+    "build_windows_candidate.py": "d04ef2bfcb301d9770428462e74fc6aa75a31183c0757dfc0a132e2e87aeaf42"
+  },
+  "upstream": {
+    "android_parser_hint": "TAILSCALE_CASE_ABSENT",
+    "desktop_parser_hint": "TAILSCALE_CASE_ABSENT",
+    "native_acceptance": "NOT_RUN",
+    "official_android": {
+      "commit": "f454fa8c569ea2a2396f2fe453ac8263832001d8",
+      "mihomo_commit": "0455d0d28c4526937380505153e65a843d8612e8",
+      "tag": "v2.11.37",
+      "url": "https://github.com/MetaCubeX/ClashMetaForAndroid/releases/tag/v2.11.37"
+    },
+    "official_mihomo": {
+      "commit": "0455d0d28c4526937380505153e65a843d8612e8",
+      "tag": "v1.19.34",
+      "url": "https://github.com/MetaCubeX/mihomo/releases/tag/v1.19.34"
+    },
+    "offline": false,
+    "pinned_mihomo": {
+      "commit": "0455d0d28c4526937380505153e65a843d8612e8",
+      "repo": "https://github.com/MetaCubeX/mihomo.git",
+      "tag": "v1.19.34"
+    },
+    "status": "UPSTREAM_UNKNOWN"
+  },
+  "r8_binary_reproduction": "PASS",
+  "version_banner": "Mihomo Meta v1.19.34-JZH-MT.1 windows amd64 with go1.26.11 unknown time"
+}

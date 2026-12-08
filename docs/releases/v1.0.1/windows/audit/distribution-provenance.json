@@ -1,0 +1,69 @@
+{
+  "product_version": "2.5.10.13",
+  "installer_sha256": "bf17e80cf5a542504a39541e2cf7459ebe89b8e7c99b8bd84b9ea99050052854",
+  "inner_installer_sha256": "578410e07653fec7a16444bcd47199326cae210c56c04c726837873e1e2c158b",
+  "authenticode_status": "NotSigned",
+  "core_sha256": "de3c4eb1a6e02226a326a782265d10900ec8d10d9ffe51f160fce45b70cf3570",
+  "build_id": "b5f213789eb19c54b244f97fa697cf7bf27155ec2154f0eb95c13927df076b76",
+  "client_commit": "c83f7ad529c7c9cb3d2d54a0955ef8c1b22a411b",
+  "desktop_build_origin": "47826940895",
+  "assembly": "Locked desktop and service binaries bundled with local Tauri CLI 2.12.3 and NSIS 3.13",
+  "rollback": {
+    "scope": "UPSTREAM_SOURCE_ROLLBACK_BUILD",
+    "upstream_version": "v1.19.34",
+    "upstream_commit": "0455d0d28c4526937380505153e65a843d8612e8",
+    "source_url": "https://github.com/MetaCubeX/mihomo/tree/0455d0d28c4526937380505153e65a843d8612e8",
+    "source_inputs": {
+      "mihomo-pinned-source.zip": "6a0a15d141ef6d406a39d7fb82935c90f39477fec3e0736649918ef6f293cf31",
+      "candidate.mod": "199473b110c46e99993e63df7d2308e586e538fa867c8208984ea7620679935f",
+      "candidate.sum": "fd58accaf24ca9d0742b0cc50961908bfc058486f458417f353379d0abd03498"
+    },
+    "version_banner": "Mihomo Meta v1.19.34-UPSTREAM-SECURITY.1 windows amd64 with go1.26.11 unknown time",
+    "artifact": "mihomo-v1.19.34-UPSTREAM-SECURITY.1-windows-amd64.exe",
+    "sha256": "e4da40e40d052e83f45dbbdc72ec1614535950db363b60b2edb8fb9ed9df03ec"
+  },
+  "rules": {
+    "scope": "WINDOWS_RULE_DATA",
+    "db_ip": {
+      "license": "CC-BY-4.0",
+      "attribution": "IP Geolocation by DB-IP (https://db-ip.com)",
+      "country": {
+        "file": "Country.mmdb",
+        "snapshot": "2026-12",
+        "url": "https://dbip.mirror.framasoft.org/files/dbip-country-lite-2026-12.mmdb.gz",
+        "archive_sha256": "377db6bea7629904eace4bfc84291d1bf9008bc05c71a1b24af2ffa37b10c521",
+        "resource_sha256": "83d74f5ddede7aa8a842e4025318f5428e06db969593a9210b92c80b17c09c1d"
+      },
+      "asn": {
+        "file": "ASN.mmdb",
+        "snapshot": "2026-11",
+        "url": "https://mirrors.edge.kernel.org/fedora/development/rawhide/Everything/x86_64/os/Packages/d/dbip-lite-asn-2026.11-1.fc46.noarch.rpm",
+        "archive_sha256": "ac6618823b55425e3c7b4825e518b24951071138be5a18b7399d185a31b5384a",
+        "resource_sha256": "81565a450281c949fc83745f5ec9cfea70b035163b1152b055645884765d153d"
+      }
+    },
+    "geosite": {
+      "license": "MIT",
+      "tag": "20261205032744",
+      "commit": "3b638b55da25c985a89e9e00fe124030dea87eab",
+      "url": "https://github.com/v2fly/domain-list-community/releases/download/20261205032744/dlc.dat",
+      "sha256": "8ea326363e981660d6cf90ea0d5554f1ed9f8fcfdbb3abee1085a8eaa910dc99",
+      "source_url": "https://codeload.github.com/v2fly/domain-list-community/tar.gz/3b638b55da25c985a89e9e00fe124030dea87eab",
+      "source_sha256": "80d4c275e3cd94d33492e117113ce1d1d17b1adb801e7b6b40ed867e7f8d7b4c"
+    },
+    "files": {
+      "Country.mmdb": "83d74f5ddede7aa8a842e4025318f5428e06db969593a9210b92c80b17c09c1d",
+      "ASN.mmdb": "81565a450281c949fc83745f5ec9cfea70b035163b1152b055645884765d153d",
+      "geoip.dat": "da52ccc180f6ae2e76bf66ad1de4492b3bb449c15af2363c53bf13bbc348a762",
+      "geosite.dat": "8ea326363e981660d6cf90ea0d5554f1ed9f8fcfdbb3abee1085a8eaa910dc99",
+      "DB-IP-COPYRIGHT.txt": "5c7accf86e8404f785225369fab7a37a2840cb72ff173413d9f2fe43d54c8679",
+      "V2FLY-LICENSE.txt": "b9d84a22870d3f21c91a4c6e410c9cc51d00902f5233ad0c84011479244bf7d2"
+    }
+  },
+  "runtime_basis": {
+    "status": "SHARED_CORE_EVIDENCE_ONLY",
+    "tested_installer_sha256": "23d648e91a03923487cebc0dc09209725508eb759cc8d0b76d757852d2f1e618",
+    "receipt_sha256": "f18e3b382e3aa0cfe0d46de4855ac5e668052be9f7f7d113d59cda594a0bca32",
+    "scope": "The custom Go core is unchanged. The replacement Windows GUI and service need their own runtime receipt."
+  }
+}

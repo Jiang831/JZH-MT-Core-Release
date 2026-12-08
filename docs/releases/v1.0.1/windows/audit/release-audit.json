@@ -1,0 +1,11 @@
+{
+  "release": "RELEASE_GO",
+  "distribution": "DISTRIBUTION_REVIEW_PASS",
+  "windows_runtime": "VM_RUNTIME_PASS",
+  "license_review": "PASS",
+  "product_sbom_review": "PASS",
+  "product_vulnerability_review": "PASS",
+  "sensitive_content_review": "PASS",
+  "distribution_review_sha256": "63a0305e7c552a6d19af6d6c42be902e87ff2f96ceeefaafcfaf92fe7cad1258",
+  "runtime_review_sha256": "d8e7c411d69cea8a4416f7e73391766fb5efe76fa128460e03fe7e0bd9c14479"
+}
