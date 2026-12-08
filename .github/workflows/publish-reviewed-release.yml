@@ -11,6 +11,10 @@ on:
         description: Publish the verified draft and mark it Latest
         type: boolean
         default: false
+      check_settings:
+        description: Test the read-only repository settings credential during verification
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -28,6 +32,13 @@ jobs:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
           persist-credentials: true
+      - name: Check repository release settings access without publishing
+        if: inputs.check_settings
+        env:
+          GH_TOKEN: ${{ secrets.JZH_RELEASE_SETTINGS_TOKEN }}
+        run: |
+          enabled=$(gh api "repos/$GITHUB_REPOSITORY/immutable-releases" --jq .enabled)
+          [[ "$enabled" == 'true' ]]
       - name: Check the reviewed tag, records, and download digests
         env:
           GH_TOKEN: ${{ github.token }}

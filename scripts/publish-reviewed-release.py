@@ -45,6 +45,14 @@ def verify_audits(records, manifest):
             gates = ("license_review", "product_sbom_review", "product_vulnerability_review", "sensitive_content_review")
             if audit.get("release") != "RELEASE_GO" or any(audit.get(gate) != "PASS" for gate in gates):
                 raise ValueError("Windows release review is incomplete")
+        if asset["kind"] == "android-apk":
+            name = "android/audit/acceptance-and-distribution.json"
+            if name not in manifest["supporting_files"]:
+                raise ValueError("Missing the locked Android distribution audit")
+            audit = json.loads((records / name).read_bytes())
+            if (audit.get("source_secret_findings_unresolved") != 0 or audit.get("apk_printable_content_secret_findings") != 0
+                    or audit.get("dependency_scan", {}).get("status") != "DEPENDENCY_SCAN_PASS"):
+                raise ValueError("Android distribution screening is incomplete")
 
 
 def matching_assets(release, manifest):
