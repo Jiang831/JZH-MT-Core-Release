@@ -1,4 +1,4 @@
-name: Verify or publish a reviewed release
+name: Verify a reviewed release
 
 on:
   workflow_dispatch:
@@ -7,14 +7,6 @@ on:
         description: Stable tag with reviewed release records and uploaded assets
         type: string
         required: true
-      publish:
-        description: Publish the verified draft and mark it Latest
-        type: boolean
-        default: false
-      check_settings:
-        description: Test the read-only repository settings credential during verification
-        type: boolean
-        default: false
 
 permissions:
   contents: read
@@ -25,51 +17,15 @@ concurrency:
 
 jobs:
   verify:
-    if: inputs.publish == false && github.repository == 'Jiang831/JZH-MT-Core-Release' && github.ref == 'refs/heads/main'
+    if: github.repository == 'Jiang831/JZH-MT-Core-Release' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 35
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
           persist-credentials: true
-      - name: Check repository release settings access without publishing
-        if: inputs.check_settings
-        env:
-          GH_TOKEN: ${{ secrets.JZH_RELEASE_SETTINGS_TOKEN }}
-        run: |
-          enabled=$(gh api "repos/$GITHUB_REPOSITORY/immutable-releases" --jq .enabled)
-          [[ "$enabled" == 'true' ]]
       - name: Check the reviewed tag, records, and download digests
         env:
           GH_TOKEN: ${{ github.token }}
           RELEASE_TAG: ${{ inputs.tag }}
-        run: python3 scripts/publish-reviewed-release.py "$RELEASE_TAG"
-
-  publish:
-    if: inputs.publish && github.repository == 'Jiang831/JZH-MT-Core-Release' && github.ref == 'refs/heads/main'
-    runs-on: ubuntu-latest
-    permissions:
-      contents: write
-    timeout-minutes: 35
-    steps:
-      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
-        with:
-          persist-credentials: true
-      - name: Confirm immutable releases with repository settings read access
-        id: policy
-        env:
-          GH_TOKEN: ${{ secrets.JZH_RELEASE_SETTINGS_TOKEN }}
-        run: |
-          if [[ -z "$GH_TOKEN" ]]; then
-            echo 'Configure JZH_RELEASE_SETTINGS_TOKEN with Administration read access on this repository.' >&2
-            exit 1
-          fi
-          enabled=$(gh api "repos/$GITHUB_REPOSITORY/immutable-releases" --jq .enabled)
-          [[ "$enabled" == 'true' ]]
-          echo 'enabled=true' >> "$GITHUB_OUTPUT"
-      - name: Publish after rechecking the reviewed draft
-        env:
-          GH_TOKEN: ${{ github.token }}
-          RELEASE_TAG: ${{ inputs.tag }}
-          RELEASE_IMMUTABILITY_VERIFIED: ${{ steps.policy.outputs.enabled }}
-        run: python3 scripts/publish-reviewed-release.py "$RELEASE_TAG" --publish
+        run: python3 scripts/verify-reviewed-release.py "$RELEASE_TAG"

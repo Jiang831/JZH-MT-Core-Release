@@ -27,10 +27,8 @@ python scripts/verify-release-intake.py release-intake v1.0.2 Jiang831/JZH-MT-Co
 
 仅做本地预检时省略 `--create-draft`。生成草稿后复核 GitHub 上的文件摘要，确认发行后，用匿名下载验证最终文件。每个已公开版本的标签及附件都固定。
 
-## 云端检查与正式发行
+## 定时检查与手动发版
 
-私有开发 Actions 负责每天的上游检查及更新去重。发生新变更时建立私有维护 Issue，经配置的 Codex 生成候选补丁和构建配方，Windows 或 Ubuntu 构建作业按配方执行。候选构建产物与报告保存在私有 Actions。验收门禁继续以实际设备回执和对应下载摘要为准。
+私有开发仓库每天北京时间 09:23 检查六条上游并按提交去重。发现新版本时创建私有 Issue，由维护者决定是否整合、构建和验收。
 
-当前正式版可在 **Actions → Verify or publish a reviewed release** 中填稳定标签做只读校验。新版本先完成签名、分发审查、对应平台验收和版本资料，再使用上面的分组预检创建草稿。确认准备完整时，可给创建草稿的命令追加 `--publish-reviewed`，它会触发 GitHub 重新核对标签、草稿附件、审核资料及不可变发行设置。发布后会匿名完整下载全部文件核验摘要，并将首页快进到该标签的已审核提交。新标签中的中英文 README 应包含该版本的完整下载地址。
-
-首次使用 GitHub 的自动正式发布前，将只读的发行仓库 Administration 令牌存为 Actions Secret `JZH_RELEASE_SETTINGS_TOKEN`。仅用于查询不可变设置。发布步骤通过 GitHub Actions 自带的仓库令牌执行。
+公开仓库的 **Actions → Verify a reviewed release** 可对指定标签运行只读预检。它检查标签、发行资料及下载 SHA-256。候选通过验收后，使用上面的命令建立正式草稿，核对附件后手动发布，再匿名下载安装包核对 SHA-256。最后更新仓库首页的下载入口。

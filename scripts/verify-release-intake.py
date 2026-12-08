@@ -206,21 +206,15 @@ if __name__ == "__main__":
     parser.add_argument("--records", type=Path)
     parser.add_argument("--grouped", action="store_true", help="Verify product-only uploads against tagged records")
     parser.add_argument("--create-draft", action="store_true", help="Create a reviewed GitHub draft after verifying")
-    parser.add_argument("--publish-reviewed", action="store_true", help="Queue the gated publication workflow after creating the draft")
     args = parser.parse_args()
     if args.grouped and not args.records:
         parser.error("--grouped requires --records")
-    if args.publish_reviewed and (not args.create_draft or args.repository != "Jiang831/JZH-MT-Core-Release"):
-        parser.error("--publish-reviewed requires --create-draft in the official JZH-MT-Core release repository")
     if args.create_draft and not args.grouped:
         parser.error("--create-draft requires --grouped")
     assets = (verify_grouped_release(args.source, args.records, args.tag, args.repository) if args.grouped
               else verify(args.source, args.tag, args.repository, args.records))
     if args.create_draft:
         create_draft(assets, args.records, args.tag, args.repository)
-        if args.publish_reviewed:
-            subprocess.run(["gh", "workflow", "run", "publish-reviewed-release.yml", "--repo", args.repository,
-                            "--ref", "main", "-f", f"tag={args.tag}", "-f", "publish=true"], check=True)
     if args.records:
         for path in assets:
             print(path)

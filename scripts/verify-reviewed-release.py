@@ -1,4 +1,4 @@
-"""Verify a prepared JZH-MT-Core Release and optionally publish its draft."""
+"""Verify the tagged JZH-MT-Core release records and download digests."""
 
 import argparse
 import hashlib
@@ -29,10 +29,6 @@ def api(path, *args):
 def sha256(path):
     with path.open("rb") as stream:
         return hashlib.file_digest(stream, "sha256").hexdigest()
-
-
-def stable_version(value):
-    return tuple(map(int, value[1:].split(".")))
 
 
 def verify_audits(records, manifest):
@@ -81,7 +77,7 @@ def verify_downloads(tag, release, manifest, directory):
     return directory
 
 
-def check(tag, publish):
+def check(tag):
     if os.environ.get("GITHUB_REPOSITORY") != REPO or not TAG.fullmatch(tag):
         raise ValueError("Use the official release repository and a stable version tag")
     ref = f"refs/tags/{tag}"
@@ -98,8 +94,6 @@ def check(tag, publish):
     if len(matches) != 1 or matches[0]["prerelease"]:
         raise ValueError("Exactly one stable GitHub draft or release is required")
     release = matches[0]
-    if publish and not release["draft"]:
-        raise ValueError("An existing release can only be checked with verify_only")
     with tempfile.TemporaryDirectory(prefix="jzh-release-") as temporary:
         work = Path(temporary)
         archive = work / "records.tar"
@@ -113,36 +107,11 @@ def check(tag, publish):
         print(run(sys.executable, ROOT / "scripts/verify-release-intake.py", assets, tag, REPO,
                   "--records", records, "--grouped"), end="")
         verify_audits(records, manifest)
-        if publish:
-            current = api(f"releases/{release['id']}")
-            matching_assets(current, manifest)
-            if current["body"] != release["body"] or not current["draft"] or api(f"commits/{tag}")["sha"] != sha:
-                raise ValueError("The reviewed draft or tag changed while checks were running")
-            previous = api("releases/latest")
-            if not previous["immutable"] or not TAG.fullmatch(previous["tag_name"]) or stable_version(tag) <= stable_version(previous["tag_name"]):
-                raise ValueError("The new release must supersede the current immutable stable version")
-            if os.environ.get("RELEASE_IMMUTABILITY_VERIFIED") != "true":
-                raise ValueError("The workflow must verify repository release immutability before publishing")
-            run("git", "fetch", "--no-tags", "origin", "refs/heads/main:refs/remotes/origin/main")
-            run("git", "merge-base", "--is-ancestor", "refs/remotes/origin/main", sha)
-            for name in ("README.md", "README.en.md"):
-                homepage = run("git", "show", f"{ref}:{name}")
-                if not all(asset["download_url"] in homepage for asset in manifest["assets"]):
-                    raise ValueError(f"{name} must point to the reviewed download URLs")
-            run("gh", "release", "edit", tag, "--repo", REPO, "--draft=false", "--latest")
-            released = api("releases/latest")
-            if released["id"] != release["id"] or not released["immutable"] or released["draft"]:
-                raise ValueError("GitHub has not confirmed the expected immutable release")
-            verify_downloads(tag, released, manifest, work / "anonymous")
-            run("git", "push", "origin", f"{sha}:refs/heads/main")
-            print(f"Published {released['html_url']} and verified all anonymous downloads.")
-        else:
-            print(f"Verified {tag} and all packaged assets.")
+        print(f"Verified {tag} and all packaged assets.")
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("tag")
-    parser.add_argument("--publish", action="store_true")
     args = parser.parse_args()
-    check(args.tag, args.publish)
+    check(args.tag)
