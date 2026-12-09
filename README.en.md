@@ -6,16 +6,16 @@ JZH-MT-Core ships complete clients for Windows and Android with a shared Mihomo/
 
 ## Stable downloads
 
-| Product | Version | Download | Guide |
-| --- | --- | --- | --- |
-| Windows x64 installer | 2.5.10.13 | [Download EXE](https://github.com/Jiang831/JZH-MT-Core-Release/releases/download/v1.0.1/Clash-Verge-Rev-JZH-MT-2.5.10-r13-x64-setup.exe) | [Installation](docs/install-windows.md) |
-| Android ARM64 app | 2.11.38 | [Download APK](https://github.com/Jiang831/JZH-MT-Core-Release/releases/download/v1.0.1/ClashMeta-T-2.11.38-arm64-v8a.apk) | [Installation](docs/install-android.md) |
-| Standalone Windows x64 core | v1.19.34-JZH-MT.1 | [Download EXE](https://github.com/Jiang831/JZH-MT-Core-Release/releases/download/v1.0.1/JZH-MT-Core-v1.19.34-JZH-MT.1-windows-amd64.exe) | [Build records](docs/releases/v1.0.1/README.md) |
+| Download | Version |
+| --- | --- |
+| [Android ARM64 APK](https://github.com/Jiang831/JZH-MT-Core-Release/releases/download/v1.0.2/ClashMeta-T-2.11.38-arm64-v8a.apk) | 2.11.38 |
+| [Windows x64 installer](https://github.com/Jiang831/JZH-MT-Core-Release/releases/download/v1.0.2/ClashVerge-T-2.5.10-r20-x64-setup.exe) | 2.5.10.20 |
+| [Standalone Windows x64 core](https://github.com/Jiang831/JZH-MT-Core-Release/releases/download/v1.0.2/JZH-MT-Core-v1.19.34-JZH-MT.3-windows-amd64.exe) | v1.19.34-JZH-MT.3 |
 
-[Stable release](https://github.com/Jiang831/JZH-MT-Core-Release/releases/tag/v1.0.1) · [Checksums](docs/releases/v1.0.1/SHA256SUMS.txt) · [Corresponding source and licenses](docs/releases/v1.0.1/README.md)
-
-[Upstream checks and release maintenance](docs/MAINTENANCE.md) · [Release download layout](docs/MAINTENANCE.md#发版附件与版本资料)
-
-[Previous release and Windows R12 rollback](https://github.com/Jiang831/JZH-MT-Core-Release/releases/tag/v1.0.0)
+[Release information](docs/releases/v1.0.2/README.md)
 
 Windows uses Clash Verge Rev. The Android app builds on ClashMetaForAndroid and incorporates the ClashMeta-T Android adaptations. This project is an independent third-party distribution.
+
+## Maintenance
+
+[Upstream checks and release maintenance](docs/MAINTENANCE.md) · [Release download layout](docs/MAINTENANCE.md#发版附件与版本资料)
