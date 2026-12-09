@@ -1,8 +1,8 @@
-# JZH-MT-Core
+# Mihomo&Tailscale-Core
 
 [English](README.en.md)
 
-JZH-MT-Core 为 Windows 和 Android 提供完整客户端。两端共用 Mihomo/Tailscale 核心。安装后可直接导入配置并完成系统授权。
+Mihomo&Tailscale-Core 为 Windows 和 Android 提供完整客户端。两端共用 Mihomo/Tailscale 核心。安装后可直接导入配置并完成系统授权。
 
 ## 正式下载
 

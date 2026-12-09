@@ -1,8 +1,8 @@
-# JZH-MT-Core
+# Mihomo&Tailscale-Core
 
 [中文](README.md)
 
-JZH-MT-Core ships complete clients for Windows and Android with a shared Mihomo/Tailscale core. Install the client, import your configuration, and grant system permissions as needed.
+Mihomo&Tailscale-Core ships complete clients for Windows and Android with a shared Mihomo/Tailscale core. Install the client, import your configuration, and grant system permissions as needed.
 
 ## Stable downloads
 
