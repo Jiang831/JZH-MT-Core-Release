@@ -14,7 +14,7 @@ JZH-MT-Core 为 Windows 和 Android 提供完整客户端。两端共用 Mihomo/
 
 [正式发行](https://github.com/Jiang831/JZH-MT-Core-Release/releases/tag/v1.0.1) · [校验值](docs/releases/v1.0.1/SHA256SUMS.txt) · [对应源码和许可证](docs/releases/v1.0.1/README.md)
 
-[上游检查与发版维护](docs/MAINTENANCE.md)
+[上游检查与发版维护](docs/MAINTENANCE.md) · [发版附件规范](docs/MAINTENANCE.md#发版附件与版本资料)
 
 [历史版本和 Windows R12 回退](https://github.com/Jiang831/JZH-MT-Core-Release/releases/tag/v1.0.0)
 

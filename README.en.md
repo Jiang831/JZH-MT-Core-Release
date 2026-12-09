@@ -14,7 +14,7 @@ JZH-MT-Core ships complete clients for Windows and Android with a shared Mihomo/
 
 [Stable release](https://github.com/Jiang831/JZH-MT-Core-Release/releases/tag/v1.0.1) · [Checksums](docs/releases/v1.0.1/SHA256SUMS.txt) · [Corresponding source and licenses](docs/releases/v1.0.1/README.md)
 
-[Upstream checks and release maintenance](docs/MAINTENANCE.md)
+[Upstream checks and release maintenance](docs/MAINTENANCE.md) · [Release download layout](docs/MAINTENANCE.md#发版附件与版本资料)
 
 [Previous release and Windows R12 rollback](https://github.com/Jiang831/JZH-MT-Core-Release/releases/tag/v1.0.0)
 
