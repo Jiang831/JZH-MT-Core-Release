@@ -38,7 +38,7 @@
 2. 按上面的规范准备三件成品和版本资料。以下以 `release-intake` 和 `v1.0.3` 为例，命令核对交付文件、标签内资料和远端提交，再创建 GitHub 草稿。
 
 ```powershell
-python scripts/verify-release-intake.py release-intake v1.0.3 Jiang831/JZH-MT-Core-Release --records docs/releases/v1.0.3 --grouped --create-draft
+python scripts/verify-release-intake.py release-intake v1.0.3 Jiang831/Mihomo-Tailscale-Core --records docs/releases/v1.0.3 --grouped --create-draft
 ```
 
 仅做本地预检时省略 `--create-draft`。生成草稿后复核 GitHub 上的文件摘要，确认发行后，用匿名下载验证最终文件。每个已公开版本的标签及附件都固定。

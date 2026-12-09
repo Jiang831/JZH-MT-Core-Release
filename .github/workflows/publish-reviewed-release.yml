@@ -17,7 +17,7 @@ concurrency:
 
 jobs:
   verify:
-    if: github.repository == 'Jiang831/JZH-MT-Core-Release' && github.ref == 'refs/heads/main'
+    if: github.repository == 'Jiang831/Mihomo-Tailscale-Core' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 35
     steps:

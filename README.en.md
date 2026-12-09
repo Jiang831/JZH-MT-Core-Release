@@ -8,9 +8,9 @@ Mihomo&Tailscale-Core ships complete clients for Windows and Android with a shar
 
 | Download | Version |
 | --- | --- |
-| [Android ARM64 APK](https://github.com/Jiang831/JZH-MT-Core-Release/releases/download/v1.0.2/ClashMeta-T-2.11.38-arm64-v8a.apk) | 2.11.38 |
-| [Windows x64 installer](https://github.com/Jiang831/JZH-MT-Core-Release/releases/download/v1.0.2/ClashVerge-T-2.5.10-r20-x64-setup.exe) | 2.5.10.20 |
-| [Standalone Windows x64 core](https://github.com/Jiang831/JZH-MT-Core-Release/releases/download/v1.0.2/JZH-MT-Core-v1.19.34-JZH-MT.3-windows-amd64.exe) | v1.19.34-JZH-MT.3 |
+| [Android ARM64 APK](https://github.com/Jiang831/Mihomo-Tailscale-Core/releases/download/v1.0.2/ClashMeta-T-2.11.38-arm64-v8a.apk) | 2.11.38 |
+| [Windows x64 installer](https://github.com/Jiang831/Mihomo-Tailscale-Core/releases/download/v1.0.2/ClashVerge-T-2.5.10-r20-x64-setup.exe) | 2.5.10.20 |
+| [Standalone Windows x64 core](https://github.com/Jiang831/Mihomo-Tailscale-Core/releases/download/v1.0.2/JZH-MT-Core-v1.19.34-JZH-MT.3-windows-amd64.exe) | v1.19.34-JZH-MT.3 |
 
 [Release information](docs/releases/v1.0.2/README.md)
 

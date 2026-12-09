@@ -12,7 +12,9 @@ import tarfile
 import tempfile
 
 
-REPO = "Jiang831/JZH-MT-Core-Release"
+REPO = "Jiang831/Mihomo-Tailscale-Core"
+LEGACY_REPO = "Jiang831/JZH-MT-Core-Release"
+LEGACY_TAGS = {"v1.0.0", "v1.0.1"}
 TAG = re.compile(r"v\d+\.\d+\.\d+")
 ASSET = re.compile(r"[A-Za-z0-9][A-Za-z0-9._+~-]{0,180}")
 ROOT = Path(__file__).resolve().parents[1]
@@ -104,8 +106,9 @@ def check(tag):
         if release["body"].replace("\r\n", "\n").strip() != (records / "RELEASE-NOTES.md").read_text(encoding="utf-8").strip():
             raise ValueError("GitHub release description differs from tagged notes")
         assets = verify_downloads(tag, release, manifest, work / "assets")
-        print(run(sys.executable, ROOT / "scripts/verify-release-intake.py", assets, tag, REPO,
-                  "--records", records, "--grouped"), end="")
+        reviewed_repository = LEGACY_REPO if tag in LEGACY_TAGS else REPO
+        print(run(sys.executable, ROOT / "scripts/verify-release-intake.py", assets, tag,
+                  reviewed_repository, "--records", records, "--grouped"), end="")
         verify_audits(records, manifest)
         print(f"Verified {tag} and all packaged assets.")
 

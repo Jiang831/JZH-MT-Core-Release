@@ -1,6 +1,6 @@
 # Android ARM64 安装与升级
 
-1. [下载完整 APK](https://github.com/Jiang831/JZH-MT-Core-Release/releases/download/v1.0.1/ClashMeta-T-2.11.38-arm64-v8a.apk)，按[发行校验值](releases/v1.0.1/SHA256SUMS.txt)核对 SHA-256。
+1. [下载完整 APK](https://github.com/Jiang831/Mihomo-Tailscale-Core/releases/download/v1.0.1/ClashMeta-T-2.11.38-arm64-v8a.apk)，按[发行校验值](releases/v1.0.1/SHA256SUMS.txt)核对 SHA-256。
 2. 打开 APK，按 Android 系统提示完成安装。包名为 `com.jiang831.cmtfa`。已安装且证书匹配的 ClashMeta-T 可以覆盖升级并保留用户配置。
 3. 打开 ClashMeta-T，在「配置」中从文件、URL 或二维码导入。扫码需要相机权限，图像在手机本地识别。
 4. 选择配置并启动。按 Android 提示授权 VPN。首次加入 Tailnet 时，在本机完成认证。若是覆盖升级，先检查原有设备是否在同一个 Tailnet 恢复在线。
